@@ -548,13 +548,23 @@ Mỗi chương: số, tiêu đề, 2–3 câu, một visual, một dòng `Điề
 - Tôn trọng `prefers-reduced-motion`; không tự chạy loop vô hạn.
 - Không scroll hijacking; không pin trên mobile.
 
+### Base reveal (không tính là moment)
+
+- Một lớp reveal dùng chung, chạy một lần khi phần tử vào view; hero chạy khi font sẵn sàng.
+- Heading: tách từng từ, mỗi từ nằm trong mask `overflow: clip`; từ trượt lên từ `translateY(112%) rotate(4deg)` về 0; 950ms, ease `cubic-bezier(.16, 1, .3, 1)`, 42ms/từ, 50ms/dòng.
+- Đoạn/lead/CTA/card: fade-up 18px, 800ms, delay 120–280ms sau heading.
+- Chỉ chạy một lần; không loop; không pin; không animate nav, button hover hay toàn bộ card.
+- Reduced motion: bỏ toàn bộ mask, nội dung hiện ngay. No-JS: nội dung hiện ngay.
+- Đây là lớp nền, không tính vào giới hạn 2 moment/trang.
+
 ### Trang chủ
 
 - `cursor-spotlight` trên hero (desktop): ánh sáng nhẹ theo con trỏ, dot grid; mobile đứng yên.
 - `counter-rolls` trên proof strip: 4 số chạy một lần.
-- Hero entrance: chữ dòng 1/2 rise, sub/CTA fade; 600–800ms.
+- Hero: tên rise từng từ; eyebrow, sub, lead, CTA, meta, status và ảnh fade-up theo sau.
+- Section heading: rise từng từ khi vào view; lead, card và lưới nội dung fade-up theo sau.
+- Contact quote: rise từng từ.
 - Project card: ảnh scale 1.02 + tilt nhẹ theo con trỏ; hover border cam; reduced motion tắt tilt.
-- Section reveal: fade-up 12px, 400ms, stagger 60ms; chỉ khi vào view.
 - Nav: underline chạy; nav nền đổi khi scroll.
 - Button arrow: dịch 3px; không magnetic để giữ chuyên nghiệp.
 - Skills chip: stagger nhẹ khi vào view; hover lift 2px.
