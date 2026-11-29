@@ -604,8 +604,10 @@ footer .link { color: var(--p-ink); }
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>
 <script type="module">
-import ui from './assets/ui/ui.js';
-ui.startAll(document);
+import { startAll } from './assets/ui/ui.js';
+try { startAll(document); } catch (e) { console.error('ui', e); }
+</script>
+<script type="module">
 const links = [...document.querySelectorAll('.nav__link')];
 const secs = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
 if (secs.length && 'IntersectionObserver' in window) {
