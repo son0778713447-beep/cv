@@ -172,16 +172,301 @@
     </div>
   </section>
 
+  <section class="d-section d-summary" aria-labelledby="tom-tat-h">
+    <div class="wrap">
+      <p class="mono d-label rv-rise">03 / Tóm tắt</p>
+      <h2 id="tom-tat-h" class="sr-only">Tóm tắt</h2>
+      <div class="d-summary__grid">
+        <article class="rv-rise">
+          <h3>Bài toán</h3>
+          <p>Giá và tồn phòng nằm rải ở ba module. Nếu trang kết quả tự tính giá theo cách riêng, khách thấy một con số trong danh sách và một con số khác khi mở chi tiết.</p>
+        </article>
+        <article class="rv-rise" style="--rv-delay:80ms">
+          <h3>Phần tôi viết</h3>
+          <p>11 tệp · 1.856 dòng · 7 tệp test. Từ chuẩn hoá query, đọc catalog, phân bổ phòng, hai route công khai, giao diện kết quả tới kiểm thử.</p>
+        </article>
+        <article class="rv-rise" style="--rv-delay:160ms">
+          <h3>Kết quả</h3>
+          <p>9 bài unit + 18 bài tích hợp, 805 assertion, chạy trên MySQL thật. Chưa có người dùng thật.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
   <section class="d-section d-section--surface" id="boi-canh" aria-labelledby="boi-canh-h">
-    <div class="wrap"><h2 id="boi-canh-h">Bài toán</h2></div>
+    <div class="wrap">
+      <div class="d-context__head">
+        <div>
+          <p class="mono d-label rv-rise">04 / Bối cảnh</p>
+          <h2 id="boi-canh-h" data-rv="heading">Bài toán</h2>
+        </div>
+        <p class="d-context__lead rv-rise">Hệ thống có 8 module nghiệp vụ và 22 bảng. Module Search không sở hữu bảng nào; nó chỉ đọc catalog của Properties, Commercial và Inventory.</p>
+      </div>
+
+      <figure class="diagram" aria-labelledby="diagram-title">
+        <svg class="diagram__svg" viewBox="0 0 800 520" role="group" aria-labelledby="diagram-title diagram-desc">
+          <title id="diagram-title">Sơ đồ 8 module nghiệp vụ</title>
+          <desc id="diagram-desc">Search ở giữa, chỉ đọc catalog từ Properties, Commercial và Inventory qua hợp đồng.</desc>
+          <defs>
+            <marker id="diagram-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M0 0 L8 4 L0 8 z" fill="#6B6458"/>
+            </marker>
+          </defs>
+          <g class="diagram__arrows" aria-hidden="true">
+            <path class="diagram__arrow" d="M400 196 L400 124" marker-end="url(#diagram-arrow)"/>
+            <path class="diagram__arrow" d="M500 260 L580 260" marker-end="url(#diagram-arrow)"/>
+            <path class="diagram__arrow" d="M472 212 L580 104" marker-end="url(#diagram-arrow)"/>
+          </g>
+          <g class="diagram__node" data-module="bookings" tabindex="0" role="button" aria-label="Bookings: đặt chỗ, giữ tồn">
+            <rect x="40" y="40" width="180" height="84" rx="10"/>
+            <text class="diagram__name" x="130" y="74">Bookings</text>
+            <text class="diagram__sub" x="130" y="96">Đặt chỗ, giữ tồn</text>
+          </g>
+          <g class="diagram__node" data-module="properties" tabindex="0" role="button" aria-label="Properties: cơ sở, loại phòng, tiện nghi">
+            <rect x="310" y="40" width="180" height="84" rx="10"/>
+            <text class="diagram__name" x="400" y="74">Properties</text>
+            <text class="diagram__sub" x="400" y="96">Cơ sở, loại phòng</text>
+          </g>
+          <g class="diagram__node" data-module="commercial" tabindex="0" role="button" aria-label="Commercial: sản phẩm phòng, giá, chính sách">
+            <rect x="580" y="40" width="180" height="84" rx="10"/>
+            <text class="diagram__name" x="670" y="74">Commercial</text>
+            <text class="diagram__sub" x="670" y="96">Sản phẩm &amp; giá</text>
+          </g>
+          <g class="diagram__node" data-module="identity" tabindex="0" role="button" aria-label="Identity: tài khoản, đăng nhập">
+            <rect x="40" y="218" width="180" height="84" rx="10"/>
+            <text class="diagram__name" x="130" y="252">Identity</text>
+            <text class="diagram__sub" x="130" y="274">Tài khoản</text>
+          </g>
+          <g class="diagram__node diagram__node--search" data-module="search" tabindex="0" role="button" aria-label="Search: đọc catalog, phân bổ phòng, giữ fingerprint">
+            <rect x="300" y="196" width="200" height="128" rx="14"/>
+            <text class="diagram__name" x="400" y="248">Search</text>
+            <text class="diagram__sub" x="400" y="272">Đọc catalog, phân bổ phòng,</text>
+            <text class="diagram__sub" x="400" y="290">giữ fingerprint.</text>
+          </g>
+          <g class="diagram__node" data-module="inventory" tabindex="0" role="button" aria-label="Inventory: tồn phòng theo từng đêm">
+            <rect x="580" y="218" width="180" height="84" rx="10"/>
+            <text class="diagram__name" x="670" y="252">Inventory</text>
+            <text class="diagram__sub" x="670" y="274">Tồn phòng</text>
+          </g>
+          <g class="diagram__node" data-module="reviews" tabindex="0" role="button" aria-label="Reviews: đánh giá sau lưu trú">
+            <rect x="40" y="396" width="180" height="84" rx="10"/>
+            <text class="diagram__name" x="130" y="430">Reviews</text>
+            <text class="diagram__sub" x="130" y="452">Đánh giá</text>
+          </g>
+          <g class="diagram__node" data-module="admin" tabindex="0" role="button" aria-label="Admin: duyệt cơ sở, nhật ký">
+            <rect x="310" y="396" width="180" height="84" rx="10"/>
+            <text class="diagram__name" x="400" y="430">Admin</text>
+            <text class="diagram__sub" x="400" y="452">Duyệt &amp; nhật ký</text>
+          </g>
+          <g class="diagram__legend" aria-hidden="true">
+            <text x="670" y="428">8 module</text>
+            <text x="670" y="448">22 bảng</text>
+          </g>
+        </svg>
+
+        <div class="diagram__grid" role="group" aria-label="Sơ đồ module trên di động">
+          <button class="diagram__pill" type="button" data-module-ref="bookings">Bookings<small>Đặt chỗ</small></button>
+          <button class="diagram__pill" type="button" data-module-ref="properties">Properties<small>Cơ sở</small></button>
+          <button class="diagram__pill" type="button" data-module-ref="commercial">Commercial<small>Sản phẩm</small></button>
+          <button class="diagram__pill" type="button" data-module-ref="identity">Identity<small>Tài khoản</small></button>
+          <button class="diagram__pill diagram__pill--search" type="button" data-module-ref="search">Search<small>Đọc catalog</small></button>
+          <button class="diagram__pill" type="button" data-module-ref="inventory">Inventory<small>Tồn phòng</small></button>
+          <button class="diagram__pill" type="button" data-module-ref="reviews">Reviews<small>Đánh giá</small></button>
+          <button class="diagram__pill" type="button" data-module-ref="admin">Admin<small>Duyệt</small></button>
+          <span class="diagram__grid-note" aria-hidden="true">8 module<br>22 bảng</span>
+        </div>
+        <figcaption class="diagram__note" data-diagram-note aria-live="polite">Chọn một module để xem vai trò.</figcaption>
+      </figure>
+
+      <blockquote class="d-quote rv-rise">Một module chỉ đọc dữ liệu của module khác qua hợp đồng, không đụng thẳng vào bảng.</blockquote>
+    </div>
   </section>
 
   <section class="d-section" id="phan-toi-viet" aria-labelledby="phan-toi-viet-h">
-    <div class="wrap"><h2 id="phan-toi-viet-h">Phần tôi viết</h2></div>
+    <div class="wrap">
+      <div class="d-work__head">
+        <div>
+          <p class="mono d-label rv-rise">05 / Phần tôi viết</p>
+          <h2 id="phan-toi-viet-h" data-rv="heading">11 tệp, một module.</h2>
+        </div>
+        <p class="d-work__lead rv-rise">Toàn bộ phần tôi viết trong module tìm kiếm: chuẩn hoá truy vấn, đọc catalog, phân bổ phòng, hai route công khai, giao diện kết quả và bảy tệp kiểm thử.</p>
+      </div>
+
+      <div class="d-work__stats rv-rise">
+        <div class="d-work__stat"><span class="d-work__num">11</span><span class="d-work__label">tệp</span></div>
+        <div class="d-work__stat"><span class="d-work__num">1.856</span><span class="d-work__label">dòng</span></div>
+        <div class="d-work__stat"><span class="d-work__num">7</span><span class="d-work__label">tệp test</span></div>
+      </div>
+      <p class="d-work__breakdown rv-rise">1.623 dòng PHP/view + 98 dòng search.js + 135 dòng test</p>
+
+      <div class="d-work__grid">
+        <div class="filemap rv-rise">
+          <div class="filemap__scroll">
+            <table class="filemap__table">
+              <caption class="sr-only">11 tệp trong module tìm kiếm và số dòng</caption>
+              <thead><tr><th scope="col">Tệp</th><th scope="col">Dòng</th></tr></thead>
+              <tbody>
+                <tr class="filemap__group"><th colspan="2" scope="colgroup">Application</th></tr>
+                <tr><th scope="row"><span class="filemap__name">SearchCriteriaFactory.php</span><span class="filemap__path">Application/Search</span></th><td class="filemap__lines">252</td></tr>
+                <tr><th scope="row"><span class="filemap__name">SearchService.php</span><span class="filemap__path">Application/Search</span></th><td class="filemap__lines">126</td></tr>
+                <tr><th scope="row"><span class="filemap__name">PropertyAllocationService.php</span><span class="filemap__path">Application/Search</span></th><td class="filemap__lines">79</td></tr>
+                <tr><th scope="row"><span class="filemap__name">PropertyAvailabilityService.php</span><span class="filemap__path">Application/Search</span></th><td class="filemap__lines">176</td></tr>
+                <tr class="filemap__group"><th colspan="2" scope="colgroup">Infrastructure</th></tr>
+                <tr><th scope="row"><span class="filemap__name">SearchCatalogRepository.php</span><span class="filemap__path">Infrastructure/Search</span></th><td class="filemap__lines">436</td></tr>
+                <tr><th scope="row"><span class="filemap__name">DeterministicRoomAllocator.php</span><span class="filemap__path">Infrastructure/Search</span></th><td class="filemap__lines">221</td></tr>
+                <tr class="filemap__group"><th colspan="2" scope="colgroup">Http</th></tr>
+                <tr><th scope="row"><span class="filemap__name">PublicSearchController.php</span><span class="filemap__path">Http/Controllers</span></th><td class="filemap__lines">232</td></tr>
+                <tr class="filemap__group"><th colspan="2" scope="colgroup">View</th></tr>
+                <tr><th scope="row"><span class="filemap__name">views/search/index.php</span><span class="filemap__path">Presentation</span></th><td class="filemap__lines">52</td></tr>
+                <tr><th scope="row"><span class="filemap__name">views/properties/public/show.php</span><span class="filemap__path">Presentation</span></th><td class="filemap__lines">49</td></tr>
+                <tr><th scope="row"><span class="filemap__name">search.js</span><span class="filemap__path">public/assets/js/search.js</span></th><td class="filemap__lines">98</td></tr>
+                <tr class="filemap__group"><th colspan="2" scope="colgroup">Tests</th></tr>
+                <tr><th scope="row"><span class="filemap__name">SearchQueryPlanTest.php</span><span class="filemap__path">tests/Unit/Search</span></th><td class="filemap__lines">135</td></tr>
+                <tr class="filemap__total"><th scope="row">Tổng</th><td>1.856</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="ui-code d-code rv-rise">
+          <div class="ui-code__tabs">
+            <span class="ui-code__tab is-on"><i class="ui-code__lang">PHP</i>DeterministicRoomAllocator.php</span>
+            <span class="d-code__meta">76–92</span>
+          </div>
+          <pre class="ui-code__pre"><code><span class="ui-code__ln" data-n="76">$walk = <span class="k">function</span> (</span>
+<span class="ui-code__ln" data-n="77">    <span class="k">int</span> $partyIndex,</span>
+<span class="ui-code__ln" data-n="78">    <span class="k">array</span> $remaining,</span>
+<span class="ui-code__ln" data-n="79">    <span class="k">array</span> $selected,</span>
+<span class="ui-code__ln" data-n="80">    <span class="k">int</span> $totalAmount,</span>
+<span class="ui-code__ln" data-n="81">) <span class="k">use</span> (&amp;$walk, &amp;$best, $parties, $candidates): <span class="k">void</span> {</span>
+<span class="ui-code__ln" data-n="82">    <span class="k">if</span> ($bestAmount !== <span class="k">null</span> &amp;&amp; $totalAmount &gt; $bestAmount) {</span>
+<span class="ui-code__ln" data-n="83">        <span class="k">return</span>;</span>
+<span class="ui-code__ln" data-n="84">    }</span>
+<span class="ui-code__ln" data-n="85">    <span class="k">if</span> ($partyIndex === <span class="f">count</span>($parties)) {</span>
+<span class="ui-code__ln" data-n="86">        $tuple = $this-&gt;<span class="f">selectedTuple</span>($selected);</span>
+<span class="ui-code__ln is-mark" data-n="87">        <span class="k">if</span> ($bestAmount === <span class="k">null</span> || $totalAmount &lt; $bestAmount</span>
+<span class="ui-code__ln" data-n="88">            || ($totalAmount === $bestAmount &amp;&amp; $tuple &lt; $bestTuple)) {</span>
+<span class="ui-code__ln" data-n="89">            $best = $selected;</span>
+<span class="ui-code__ln" data-n="90">            $bestAmount = $totalAmount;</span>
+<span class="ui-code__ln" data-n="91">            $bestTuple = $tuple;</span>
+<span class="ui-code__ln" data-n="92">        }</span></code></pre>
+          <div class="ui-code__hint"><span class="ui-dot"></span><span>DeterministicRoomAllocator.php, dòng 76–92: cắt nhánh và so hoà.</span></div>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <section class="d-section d-section--surface" id="quyet-dinh" aria-labelledby="quyet-dinh-h">
-    <div class="wrap"><h2 id="quyet-dinh-h">Bốn quyết định</h2></div>
+  <section class="d-section d-section--surface" id="quyet-dinh" data-moment="pinned-chapters" aria-labelledby="quyet-dinh-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <span class="mono">04 / Bốn quyết định</span>
+        <h2 id="quyet-dinh-h" data-rv="heading">Bốn <em>quyết định.</em></h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>Không đoán query</h3>
+            <p>Đọc query string, chặn tối đa 5 phòng, 10 người lớn và 30 đêm; mọi bộ lọc chỉ nhận giá trị trong danh sách cho phép. Sai thì báo lỗi thay vì đoán.</p>
+            <figure class="mo-pc__visual decision-visual">
+              <div class="decision-card decision-card--form">
+                <span class="dc-kicker">01 / Kiểm tra query</span>
+                <div class="dc-form">
+                  <div class="dc-field dc-field--bad">
+                    <span class="dc-label">Số phòng</span>
+                    <span class="dc-input" aria-hidden="true">7</span>
+                  </div>
+                  <div class="dc-field">
+                    <span class="dc-label">Người lớn</span>
+                    <span class="dc-input dc-input--ok" aria-hidden="true">2</span>
+                  </div>
+                  <div class="dc-field">
+                    <span class="dc-label">Số đêm</span>
+                    <span class="dc-input dc-input--ok" aria-hidden="true">3</span>
+                  </div>
+                </div>
+                <p class="dc-error">Tối đa 5 phòng.</p>
+                <p class="dc-mono">rooms=7 <span aria-hidden="true">→</span> 422</p>
+              </div>
+            </figure>
+            <p class="decision-learn"><span class="mo-pc__p-in">Điều tôi học được: Input xấu phải trả lỗi rõ, không âm thầm sửa.</span></p>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Đọc catalog một lần</h3>
+            <p>Lấy cơ sở đang hoạt động tại TP.HCM, sản phẩm đang mở bán, kèm tồn và giá từng đêm, gom theo lô để không phát sinh truy vấn N+1.</p>
+            <figure class="mo-pc__visual decision-visual">
+              <div class="decision-card decision-card--queries">
+                <span class="dc-kicker">02 / Query plan</span>
+                <div class="dc-query dc-query--bad"><span class="dc-query__n">N+1</span><span class="dc-query__name">1 query / đêm</span><span class="dc-query__meta">31 query</span></div>
+                <p class="dc-arrow">↓ gom theo lô</p>
+                <div class="dc-query"><span class="dc-query__n">01</span><span class="dc-query__name">properties</span><span class="dc-query__meta">1 query</span></div>
+                <div class="dc-query"><span class="dc-query__n">02</span><span class="dc-query__name">room_products + prices</span><span class="dc-query__meta">1 query</span></div>
+                <div class="dc-query"><span class="dc-query__n">03</span><span class="dc-query__name">inventory by night</span><span class="dc-query__meta">1 query</span></div>
+                <p class="dc-note"><span class="dc-badge">3 query</span> thay vì 31</p>
+              </div>
+            </figure>
+            <p class="decision-learn"><span class="mo-pc__p-in">Điều tôi học được: Một màn hình có thể giấu 30 query nếu không nhìn query plan.</span></p>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Phân bổ phòng có thứ tự</h3>
+            <p>Thử tối đa hai nhánh theo thời điểm thanh toán, cắt nhánh khi tổng tiền đã vượt phương án tốt nhất; hoà giá thì so tuple (loại phòng, sản phẩm) để kết quả lặp lại được.</p>
+            <figure class="mo-pc__visual decision-visual">
+              <div class="decision-card decision-card--code">
+                <span class="dc-kicker">03 / Phân bổ</span>
+                <div class="dc-tree" aria-hidden="true">
+                  <div class="dc-tree__root">2 khách · 1 phòng</div>
+                  <div class="dc-tree__branches">
+                    <span class="dc-tree__branch dc-tree__branch--win">STD · 4.407.000</span>
+                    <span class="dc-tree__branch dc-tree__branch--cut">FAM · 6.100.000</span>
+                    <span class="dc-tree__branch dc-tree__branch--cut">STE · 8.200.000</span>
+                  </div>
+                  <span class="dc-tree__label">cắt nhánh khi tổng &gt; best</span>
+                </div>
+                <div class="ui-code d-code d-code--mini">
+                  <div class="ui-code__tabs">
+                    <span class="ui-code__tab is-on"><i class="ui-code__lang">PHP</i>DeterministicRoomAllocator.php</span>
+                    <span class="d-code__meta">87–88</span>
+                  </div>
+                  <pre class="ui-code__pre"><code><span class="ui-code__ln" data-n="85">    <span class="k">if</span> ($partyIndex === <span class="f">count</span>($parties)) {</span>
+<span class="ui-code__ln" data-n="86">        $tuple = $this-&gt;<span class="f">selectedTuple</span>($selected);</span>
+<span class="ui-code__ln is-mark" data-n="87">        <span class="k">if</span> ($bestAmount === <span class="k">null</span> || $totalAmount &lt; $bestAmount</span>
+<span class="ui-code__ln" data-n="88">            || ($totalAmount === $bestAmount &amp;&amp; $tuple &lt; $bestTuple)) {</span>
+<span class="ui-code__ln" data-n="89">            $best = $selected;</span>
+<span class="ui-code__ln" data-n="90">            $bestAmount = $totalAmount;</span>
+<span class="ui-code__ln" data-n="91">            $bestTuple = $tuple;</span>
+<span class="ui-code__ln" data-n="92">        }</span></code></pre>
+                </div>
+              </div>
+            </figure>
+            <p class="decision-learn"><span class="mo-pc__p-in">Điều tôi học được: Cùng input phải ra cùng output, nếu không thì không viết được test.</span></p>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Giữ giá khớp giữa hai trang</h3>
+            <p>Trang kết quả và trang chi tiết dùng chung bộ tính giá, bộ phân bổ và một fingerprint. Mở chi tiết mà fingerprint lệch thì trả selectionChanged kèm lý do.</p>
+            <figure class="mo-pc__visual decision-visual">
+              <div class="decision-card decision-card--fingerprint">
+                <span class="dc-kicker">04 / Fingerprint</span>
+                <div class="dc-prices">
+                  <div class="dc-price">
+                    <span class="dc-label">Trang kết quả</span>
+                    <span class="dc-price__total">4.407.000 ₫</span>
+                    <span class="dc-break">3 đêm · thuế 8% + phí 5%</span>
+                    <span class="dc-fp">9adc24a1</span>
+                  </div>
+                  <div class="dc-price dc-price--warn">
+                    <span class="dc-label">Chi tiết · đổi ngày</span>
+                    <span class="dc-price__total">4.512.000 ₫</span>
+                    <span class="dc-break">3 đêm · thuế 8% + phí 5%</span>
+                    <span class="dc-fp">08892731</span>
+                    <span class="dc-warn">Lựa chọn đã thay đổi</span>
+                  </div>
+                </div>
+                <p class="dc-note dc-note--center">Cùng một bộ tính giá · cùng một fingerprint</p>
+              </div>
+            </figure>
+            <p class="decision-learn"><span class="mo-pc__p-in">Điều tôi học được: Dữ liệu hiển thị phải có nguồn và thời điểm rõ ràng.</span></p>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame" aria-hidden="true"></div>
+    </div>
   </section>
 
   <section class="d-section" id="kiem-thu" aria-labelledby="kiem-thu-h">
