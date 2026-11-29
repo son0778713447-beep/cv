@@ -1,0 +1,20 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+
+const html = readFileSync(new URL('../du-an/system-room-booking/index.html', import.meta.url), 'utf8');
+
+test('proof sections carry tests, screenshots, limits and next links', () => {
+  assert.match(html, /27 tests, 805 assertions/);
+  assert.match(html, /OK \(27 tests, 805 assertions\)/);
+  assert.match(html, /9<\/span>\s*<span[^>]*>unit/s);
+  assert.match(html, /18<\/span>\s*<span[^>]*>integration/s);
+  assert.match(html, /data-terminal/);
+  assert.match(html, /data-moment="picture-develops"/);
+  assert.match(html, /project\/search\.png/);
+  assert.match(html, /project\/detail\.png/);
+  assert.match(html, /Chưa có người dùng thật/);
+  assert.match(html, /Bản mô phỏng/);
+  assert.match(html, /href="\.\.\/\.\.\/#du-an"/);
+  assert.match(html, /mailto:son\.nt\.65cntt@ntu\.edu\.vn/);
+});

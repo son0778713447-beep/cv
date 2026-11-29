@@ -1,5 +1,6 @@
 import { initReveal } from './reveal.js';
 import '../moments/moments.js';
+import { once } from '../moments/lib.js';
 import { mountDemo } from './demo/demo.js';
 
 const MODULES = {
@@ -86,6 +87,19 @@ export function initDiagram(root = document) {
   };
 }
 
+export function initTerminal(root = document) {
+  const terminal = root.querySelector('[data-terminal]');
+  if (!terminal) return { destroy() {} };
+  const reduced = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced || !('IntersectionObserver' in window)) {
+    terminal.classList.add('is-on');
+    return { destroy() {} };
+  }
+  const handle = once(terminal, () => terminal.classList.add('is-on'), { threshold: 0.4 });
+  return { destroy() { handle.destroy(); } };
+}
+
 initReveal();
 mountDemo();
 initDiagram();
+initTerminal();

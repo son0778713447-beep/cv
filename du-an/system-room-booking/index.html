@@ -359,7 +359,7 @@
   <section class="d-section d-section--surface" id="quyet-dinh" data-moment="pinned-chapters" aria-labelledby="quyet-dinh-h">
     <div class="wrap mo-pc__grid">
       <div class="mo-pc__text">
-        <span class="mono">04 / Bốn quyết định</span>
+        <span class="mono">06 / Bốn quyết định</span>
         <h2 id="quyet-dinh-h" data-rv="heading">Bốn <em>quyết định.</em></h2>
         <ol class="mo-pc__steps">
           <li class="mo-pc__step">
@@ -470,11 +470,89 @@
   </section>
 
   <section class="d-section" id="kiem-thu" aria-labelledby="kiem-thu-h">
-    <div class="wrap"><h2 id="kiem-thu-h">Kiểm thử</h2></div>
+    <div class="wrap">
+      <div class="d-tests__head">
+        <div>
+          <p class="mono d-label rv-rise">07 / Kiểm thử</p>
+          <h2 id="kiem-thu-h" data-rv="heading">27 bài test.<br><em>805 assertion.</em></h2>
+        </div>
+        <p class="d-tests__lead rv-rise">Chạy trên MySQL thật. Query plan được khóa bằng SearchQueryPlanTest để chắc rằng chỉ mục tổng hợp được dùng.</p>
+      </div>
+
+      <div class="terminal rv-rise" data-terminal>
+        <div class="terminal__bar" aria-hidden="true"><span></span><span></span><span></span><b>phpunit</b></div>
+        <pre class="terminal__body"><span class="terminal__line" style="--i:0">$ phpunit</span>
+<span class="terminal__line" style="--i:1">...........................</span>
+<span class="terminal__line terminal__line--sum" style="--i:2">27 tests, 805 assertions</span>
+<span class="terminal__line terminal__line--ok" style="--i:3">OK (27 tests, 805 assertions)</span></pre>
+      </div>
+
+      <div class="d-tests__stats rv-rise">
+        <div class="d-tests__stat"><span class="d-tests__num">9</span><span class="d-tests__label">unit</span></div>
+        <div class="d-tests__stat"><span class="d-tests__num">18</span><span class="d-tests__label">integration</span></div>
+        <div class="d-tests__stat"><span class="d-tests__num">805</span><span class="d-tests__label">assertion</span></div>
+      </div>
+    </div>
   </section>
 
-  <section class="d-section d-section--surface" id="gioi-han" aria-labelledby="gioi-han-h">
-    <div class="wrap"><h2 id="gioi-han-h">Giới hạn</h2></div>
+  <section class="d-section d-shots" id="anh" aria-labelledby="anh-h">
+    <div class="wrap">
+      <p class="mono d-label rv-rise">08 / Ảnh</p>
+      <h2 id="anh-h" class="sr-only">Ảnh</h2>
+
+      <figure class="shot rv-rise">
+        <div class="shot__frame" data-moment="picture-develops" data-moment-opts='{"look":"print"}'>
+          <img src="../../project/search.png" srcset="../../project/search-800.png 800w, ../../project/search.png 1440w" sizes="(max-width: 1023px) 92vw, 1100px" width="1440" height="800" alt="Trang kết quả tìm kiếm của đồ án: bộ lọc theo giá, thanh toán và loại chỗ nghỉ, danh sách cơ sở kèm phòng được phân bổ và tổng giá ba đêm." loading="lazy" decoding="async" crossorigin="anonymous">
+        </div>
+        <figcaption>Trang kết quả: bộ lọc theo giá, thanh toán, loại chỗ nghỉ; mỗi thẻ hiển thị phòng được phân bổ, tổng giá ba đêm và thời điểm thanh toán.</figcaption>
+      </figure>
+
+      <figure class="shot shot--detail rv-rise">
+        <div class="shot__frame">
+          <img src="../../project/detail.png" srcset="../../project/detail-800.png 800w, ../../project/detail.png 1440w" sizes="(max-width: 1023px) 92vw, 1100px" width="1440" height="900" alt="Trang chi tiết cơ sở lưu trú: ảnh, tiện ích, hai lựa chọn thanh toán và tổng giá." loading="lazy" decoding="async">
+        </div>
+        <figcaption>Trang chi tiết: ảnh, tiện ích, hai lựa chọn thanh toán và tổng giá.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="d-section d-section--surface d-limits" id="gioi-han" aria-labelledby="gioi-han-h">
+    <div class="wrap">
+      <p class="mono d-label rv-rise">09 / Giới hạn</p>
+      <h2 id="gioi-han-h" data-rv="heading">Giới hạn.</h2>
+      <p class="d-limits__text rv-rise">Đây là đồ án nhóm ba người; phần tôi viết là module tìm kiếm. Chưa có người dùng thật. Bản mô phỏng trên trang này chạy client-side với dữ liệu mẫu 30 cơ sở; bản gốc chạy PHP/MySQL. Nút đặt phòng chưa hoạt động trong giai đoạn này.</p>
+    </div>
+  </section>
+
+  <section class="d-section d-next" id="tiep-theo" aria-labelledby="tiep-theo-h">
+    <div class="wrap">
+      <p class="mono d-label rv-rise">10 / Tiếp theo</p>
+      <h2 id="tiep-theo-h" data-rv="heading">Đi tiếp.</h2>
+
+      <ul class="d-next__links rv-rise">
+        <li><a href="../../index.html"><span>Về trang chủ</span><span aria-hidden="true">←</span></a></li>
+        <li><a href="../../#du-an"><span>Các dự án khác</span><span aria-hidden="true">↗</span></a></li>
+        <li><a href="mailto:son.nt.65cntt@ntu.edu.vn"><span>Gửi email</span><span aria-hidden="true">↗</span></a></li>
+      </ul>
+
+      <div class="d-next__repos rv-rise">
+        <a class="d-next__repo" href="https://github.com/son0778713447-beep/65133051-AppQuanLyChiTieu" target="_blank" rel="noopener">
+          <span class="d-next__repo-name">AppQuanLyChiTieu</span>
+          <span class="d-next__repo-desc">Ứng dụng quản lý chi tiêu Android: Firebase Auth, Firestore, MVVM, MPAndroidChart.</span>
+          <span class="d-next__repo-meta">Java · Android · Firebase ↗</span>
+        </a>
+        <a class="d-next__repo" href="https://github.com/son0778713447-beep/65133051-AndroidProgramming" target="_blank" rel="noopener">
+          <span class="d-next__repo-name">AndroidProgramming</span>
+          <span class="d-next__repo-desc">18 ứng dụng nhỏ trong học phần Android: intent, fragment, RecyclerView, một bản demo Firebase.</span>
+          <span class="d-next__repo-meta">Java · Android ↗</span>
+        </a>
+        <a class="d-next__repo" href="https://github.com/son0778713447-beep/MaNguonMo_CNTT2" target="_blank" rel="noopener">
+          <span class="d-next__repo-name">MaNguonMo_CNTT2</span>
+          <span class="d-next__repo-desc">34 tệp bài tập PHP: form, mảng, đọc ghi tệp, không framework.</span>
+          <span class="d-next__repo-meta">PHP · HTML ↗</span>
+        </a>
+      </div>
+    </div>
   </section>
 </main>
 
