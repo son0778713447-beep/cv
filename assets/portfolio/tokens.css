@@ -1,0 +1,31 @@
+:root {
+  --paper: #f5f0e6;
+  --surface: #eae3d4;
+  --ink: #1e1b16;
+  --muted: #6b6458;
+  --line: rgba(30, 27, 22, .14);
+  --accent: #f25c2a;
+  --accent-ink: #1e1b16;
+  --accent-text: #b83a12;
+  --ink-bg: #1a1712;
+  --ink-ink: #f5f0e6;
+  --ink-muted: #a9a296;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-text: "Be Vietnam Pro", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --wrap: 1240px;
+  --pad: clamp(20px, 4vw, 48px);
+
+  --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 24px; --s-6: 32px; --s-7: 48px;
+  --gutter: clamp(16px, 2.4vw, 32px);
+  --t-lead: 18px;
+  --r-md: 12px;
+  --ground-bg: var(--surface);
+  --bg: var(--paper);
+  --nav: 76px;
+  --u-bg: var(--paper); --u-fill: var(--surface); --u-fill-2: #e0d8c8;
+  --u-ink: var(--ink); --u-muted: var(--muted); --u-soft: #8d8578;
+  --u-line: var(--line); --u-accent: var(--accent-text); --u-r3: 6px;
+  --u-ease: cubic-bezier(.16, 1, .3, 1);
+}
+@media (max-width: 639px) { :root { --nav: 66px; } }

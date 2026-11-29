@@ -1,732 +1,86 @@
 <!doctype html>
-<html lang="vi" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
+<html lang="vi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nguyễn Trường Sơn: Software Engineering Student, Đại học Nha Trang</title>
-<meta name="description" content="Nguyễn Trường Sơn, sinh viên Công nghệ phần mềm Đại học Nha Trang, GPA 3.05/4.0. Backend PHP và JavaScript; định hướng .NET. Đồ án: hệ thống đặt phòng trực tuyến, module tìm kiếm.">
-<link rel="canonical" href="https://son0778713447-beep.github.io/cv/">
-<meta property="og:type" content="profile">
-<meta property="og:title" content="Nguyễn Trường Sơn: Software Engineering Student">
-<meta property="og:description" content="Sinh viên Công nghệ phần mềm, Đại học Nha Trang. Backend PHP, JavaScript; định hướng .NET. Đồ án: hệ thống đặt phòng trực tuyến.">
-<meta property="og:image" content="https://son0778713447-beep.github.io/cv/share.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="800">
-<meta property="og:image:alt" content="Trang chủ: tên Nguyễn Trường Sơn, dòng Software Engineering Student, cạnh ảnh chụp trang kết quả tìm kiếm của đồ án đặt phòng.">
-<meta property="og:url" content="https://son0778713447-beep.github.io/cv/">
-<meta property="profile:first_name" content="Trường Sơn">
-<meta property="profile:last_name" content="Nguyễn">
-<meta name="twitter:card" content="summary_large_image">
+<title>Nguyễn Trường Sơn — Backend Developer, .NET & Web</title>
+<meta name="description" content="Sinh viên Công nghệ phần mềm Đại học Nha Trang. Backend PHP/JavaScript, đang thực tập .NET tại Sweetsoft. Case study module tìm kiếm: 11 tệp, 1.856 dòng, 805 assertion.">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__revealReady)document.documentElement.classList.add('rv-safe')},2500)</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#dfdedb">
-<meta name="site-kind" content="other">
-<meta name="page-type" content="service">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400..700&family=Libre+Franklin:wght@400..600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/system.css">
-<link rel="stylesheet" href="assets/ui/cards.css">
-<link rel="stylesheet" href="assets/motion/motion.css">
-<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
-<link rel="stylesheet" href="assets/layout/layout.css">
-<link rel="stylesheet" href="assets/icons/icon.css">
-<link rel="stylesheet" href="assets/ui/base.css">
-<link rel="stylesheet" href="assets/ui/code/fragment.css">
-<link rel="stylesheet" href="assets/ui/files/fragment.css">
-<link rel="stylesheet" href="assets/ui/doc/fragment.css">
-<style>
-:root {
-  --p-bg: #dfdedb; --p-surface: #d3d2ce; --p-ink: #26251e; --p-muted: #45433b;
-  --p-accent: #2456d6; --p-accent-ink: #ffffff; --p-action: #2456d6; --p-action-ink: #ffffff;
-  --p-inv-bg: #201f19; --p-inv-surface: #2b2a23; --p-inv-ink: #e4e2dc; --p-inv-muted: #9c9a92;
-  --p-inv-accent: #8fa9ff; --p-inv-accent-ink: #1a1a15; --p-inv-action: #e4e2dc; --p-inv-action-ink: #1a1a15;
-  --font-display: "Source Serif 4", Georgia, serif;
-  --font-text: "Libre Franklin", system-ui, sans-serif;
-  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  --display-weight: 400;
-  --display-tracking: -0.02em;
-  --display-tracking-xl: -0.026em;
-  --ink-body: #3a3830;
-  --hair: color-mix(in srgb, var(--p-ink) 15%, transparent);
-  --hair-inv: color-mix(in srgb, var(--p-inv-ink) 16%, transparent);
-}
-
-/* grounds: stone, surface, stone, ink, surface, stone, ink, surface */
-.band--surface { background: var(--p-surface); }
-.band--ink {
-  background: var(--p-inv-bg); color: var(--p-inv-ink);
-  --bg: var(--p-inv-bg); --surface: var(--p-inv-surface);
-  --ink: var(--p-inv-ink); --muted: var(--p-inv-muted);
-  --accent: var(--p-inv-accent); --action: var(--p-inv-action); --action-ink: var(--p-inv-action-ink);
-}
-
-/* every section after the hero is one screen or two, exactly; the content is sized to fit */
-main > :is(section, .section):not(.hero) {
-  display: flex; flex-direction: column; justify-content: center;
-  height: auto; min-height: calc(var(--h, 1) * 100vh); min-height: calc(var(--h, 1) * 100svh);
-}
-main > :is(section, .section):not(.hero) > :is(.wrap, .container) { flex: 0 0 auto; height: auto; min-height: 0; }
-@media (max-width: 639px) {
-  main > :is(section, .section):not(.hero) { min-height: calc(var(--hm, var(--h, 1)) * 100vh); min-height: calc(var(--hm, var(--h, 1)) * 100svh); }
-}
-@media (max-width: 1439px) { #ky-nang { --h: 1.2 !important; } }
-@media (max-width: 1180px) { #ky-nang { --h: 1.35 !important; } }
-
-/* ---------- type scale: one size per level ---------- */
-h2 { font-size: clamp(26px, 2.4vw, 34px); line-height: 1.12; letter-spacing: -0.022em; }
-h3 { font-size: 20px; line-height: 1.25; letter-spacing: -0.01em; }
-.fig { font-family: var(--font-display); font-size: 30px; font-weight: 400; line-height: 1; letter-spacing: -0.02em; }
-
-/* ---------- hero ---------- */
-main > .hero { padding-bottom: calc(var(--hpadb) + var(--bar)); }
-.hero__grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); row-gap: 30px; align-items: start; }
-.hero__copy { grid-column: 1 / span 5; }
-.hero__figure { grid-column: 8 / span 5; margin: 0; }
-h1 { font-size: clamp(40px, 4.2vw, 68px); line-height: 1.02; letter-spacing: -0.03em; }
-h1 .h1__what { display: block; margin-top: 10px; font-size: clamp(19px, 1.35vw, 25px); line-height: 1.2; letter-spacing: -0.012em; color: var(--p-muted); }
-.hero__tagline { margin-top: 16px; font-size: clamp(15px, 0.85vw + 12px, 18px); line-height: 1.4; color: var(--p-ink); }
-.hero__lead { margin-top: 14px; max-width: 42ch; }
-.hero__cta { margin-top: 24px; }
-.hero__links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 18px; font-size: var(--t-small); }
-.hero__links .link { font-size: var(--t-small); font-weight: 400; }
-.hero__links .link::after { content: none; }
-.hero__meta { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--hair); color: var(--p-muted); font-size: 13px; line-height: 1.5; }
-.shot { margin: 0; }
-.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--hair); border-radius: var(--r-md); background: #f4f2ec; box-shadow: 0 1px 2px rgba(38,37,30,.07), 0 34px 70px -46px rgba(38,37,30,.55); }
-
-/* ---------- shared split ---------- */
-.split { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); row-gap: 34px; align-items: start; }
-.split__a { grid-column: 1 / span 5; }
-.split__b { grid-column: 7 / span 6; }
-.split__half-a { grid-column: 1 / span 6; }
-.split__half-b { grid-column: 7 / span 6; }
-
-/* ---------- about ---------- */
-.about p { max-width: 58ch; }
-.about p + p { margin-top: 14px; }
-.profile { display: grid; margin-top: 26px; border-top: 1px solid var(--hair); }
-.profile > div { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 2px 16px; padding-block: 12px; border-bottom: 1px solid var(--hair); }
-.profile dt { color: var(--p-muted); font-size: var(--t-small); }
-.profile dd { margin: 0; font-size: var(--t-body); }
-.files-lead { margin-bottom: 18px; max-width: 46ch; }
-.section-meta { margin-top: 8px; color: var(--p-muted); font-size: 12px; letter-spacing: .01em; }
-.filelist { border-top: 1px solid var(--hair); }
-.filelist > li { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-block: 7px; border-bottom: 1px solid var(--hair); }
-.filelist__name { font-family: var(--font-mono); font-size: 12.5px; line-height: 20px; overflow-wrap: anywhere; }
-.filelist__kind { flex: none; color: var(--p-muted); font-size: 12px; }
-.filelist__meta { margin-top: 12px; color: var(--p-muted); font-size: 12px; }
-.course-h { margin-bottom: 14px; font-family: var(--font-display); font-weight: 400; }
-.course { border-top: 1px solid var(--hair); }
-.course > div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 4px 20px; padding-block: 12px; border-bottom: 1px solid var(--hair); }
-.course dt { color: var(--p-muted); font-size: var(--t-small); }
-.course dd { margin: 0; font-size: var(--t-body); line-height: 1.55; }
-.exp__org { font-family: var(--font-display); font-size: clamp(24px, 2vw, 30px); line-height: 1.1; letter-spacing: -0.02em; }
-.exp__list { margin-top: 18px; border-top: 1px solid var(--hair); }
-.exp__row { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 2px 18px; padding-block: 12px; border-bottom: 1px solid var(--hair); font-size: var(--t-body); }
-.exp__row dt { color: var(--p-muted); }
-.exp__row dd { margin: 0; }
-.exp__lead { font-size: var(--t-lead); line-height: 1.5; max-width: 46ch; }
-.exp__note { margin-top: 20px; color: var(--ink-body); font-size: var(--t-small); line-height: 1.55; max-width: 46ch; }
-.exp__week { margin-top: 26px; color: var(--p-muted); font-size: var(--t-small); }
-.exp__week b { color: var(--p-ink); font-weight: 600; font-variant-numeric: tabular-nums; }
-.weeks { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 8px; margin: 10px 0 0; padding: 0; list-style: none; max-width: 46ch; }
-.weeks > li { padding-top: 9px; border-top: 2px solid var(--hair); color: var(--p-muted); font-family: var(--font-mono); font-size: 12px; line-height: 1; }
-.weeks > li.is-now { border-top-color: var(--p-ink); color: var(--p-ink); font-weight: 600; }
-
-/* ---------- skills ---------- */
-.legend { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-bottom: 18px; color: var(--p-muted); font-size: 12.5px; }
-.legend span { display: inline-flex; align-items: center; gap: 8px; }
-.sk-mark { width: 6px; height: 6px; border-radius: 50%; background: var(--p-accent); flex: none; }
-.sk-mark--learned { background: transparent; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--p-muted) 70%, transparent); }
-.sk-list { display: grid; }
-.sk-row { padding-block: 16px; border-top: 1px solid var(--hair); }
-.sk-row:first-child { border-top: 0; padding-top: 0; }
-.sk-row h3 { font-family: var(--font-display); font-weight: 400; }
-.sk-items { display: flex; flex-wrap: wrap; gap: 5px 18px; margin-top: 9px; font-size: var(--t-body); }
-.sk-items > span { display: inline-flex; align-items: center; gap: 8px; }
-.sk-items > span.is-learned { color: var(--p-muted); }
-.note-panel { border: 1px solid var(--hair); border-radius: var(--r-md); background: color-mix(in srgb, #f6f4ef 55%, transparent); padding: 22px 24px; }
-.note-panel h3 { font-family: var(--font-display); font-weight: 400; }
-.note-panel p { margin-top: 10px; color: var(--ink-body); font-size: var(--t-small); line-height: 1.55; max-width: 46ch; }
-.note-panel p:first-of-type { margin-top: 12px; }
-.proj-code .ui-code { width: 100%; }
-.proj-code .ui-code__pre { overflow-x: auto; font-size: clamp(10.5px, 0.45vw + 5.9px, 12.5px); line-height: 18px; }
-.proj-code .ui-code__tab { font-family: var(--font-mono); font-size: 12px; }
-.proj-code { margin-top: 14px; }
-.split__b > .proj-code:first-child { margin-top: 0; }
-.ui-doc__note :is(.ui-doc__msg, .ui-doc__where) { overflow-wrap: anywhere; }
-.ui-file { height: 140px; }
-.ui-files .ui-file__name { white-space: normal; overflow: visible; overflow-wrap: anywhere; font-size: 12px; line-height: 14px; text-wrap: balance; }
-#ky-nang .section-head { margin-bottom: 26px; }
-.note-panel { padding: 16px 20px; margin-top: 16px; }
-.note-panel p { max-width: 62ch; }
-
-/* ---------- project, ink ---------- */
-.p-head h2 { max-width: 24ch; }
-.p-head .t-label { color: var(--p-inv-muted); margin-bottom: 16px; }
-.p-repo { margin-top: 14px; font-family: var(--font-mono); font-size: 12.5px; letter-spacing: .01em; color: var(--p-inv-muted); }
-.p-tech { display: flex; flex-wrap: wrap; margin-top: 10px; font-family: var(--font-mono); font-size: 12px; line-height: 1.6; color: var(--p-inv-muted); }
-.p-tech span { white-space: nowrap; }
-.p-tech span + span::before { content: "·"; margin-inline: 9px; opacity: .6; }
-.p-cap { margin-top: 10px; color: var(--p-inv-muted); font-size: 12.5px; line-height: 1.5; }
-.p-lead { margin-top: 18px; max-width: 60ch; color: #c9c7c0; font-size: var(--t-lead); line-height: 1.5; }
-.p-facts { margin-top: 22px; max-width: 62ch; color: #c9c7c0; font-size: var(--t-small); line-height: 1.6; }
-.p-facts b { color: var(--p-inv-ink); font-weight: 600; }
-.p-shot { margin-top: clamp(28px, 3.4vw, 44px); }
-.p-shot img { display: block; width: 100%; height: auto; border-radius: var(--r-md); box-shadow: 0 0 0 1px var(--hair-inv), 0 40px 80px -50px #000; }
-.p-cta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-top: clamp(22px, 2.6vw, 30px); }
-.p-cta .link { color: var(--p-inv-ink); }
-.role-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 24px; margin-top: clamp(24px, 2.8vw, 32px); }
-.role-card { padding-top: 16px; border-top: 1px solid var(--hair-inv); }
-.role-card b { display: block; font-family: var(--font-display); font-size: 18px; font-weight: 400; color: var(--p-inv-ink); }
-.role-card span { display: block; margin-top: 6px; color: #c9c7c0; font-size: 13px; line-height: 1.5; }
-
-/* ---------- project detail ---------- */
-.part { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--gutter); }
-.part > li { padding-block: 16px; border-top: 1px solid var(--hair); }
-.part > li:nth-child(1), .part > li:nth-child(2) { border-top: 0; padding-top: 0; }
-.part b { display: block; font-family: var(--font-display); font-size: 18px; font-weight: 400; line-height: 1.2; }
-.part p { margin-top: 5px; color: var(--ink-body); font-size: var(--t-small); line-height: 1.5; max-width: 46ch; }
-.file { display: block; margin-top: 7px; font-family: var(--font-mono); font-size: 11px; line-height: 1.5; color: var(--p-muted); overflow-wrap: anywhere; }
-.ps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 var(--gutter); margin-top: clamp(26px, 3vw, 36px); }
-.ps h3 { font-family: var(--font-display); font-weight: 400; }
-.ps p { margin-top: 6px; color: var(--ink-body); font-size: var(--t-small); line-height: 1.55; max-width: 46ch; }
-.detail-shot { margin-top: clamp(26px, 3vw, 36px); }
-.detail-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--hair); border-radius: var(--r-md); box-shadow: 0 30px 60px -44px rgba(38,37,30,.5); }
-
-/* ---------- other projects ---------- */
-.repo-list { display: grid; }
-.repo-list > li { padding-block: 16px; border-top: 1px solid var(--hair); }
-.repo-list > li:first-child { border-top: 0; padding-top: 0; }
-.repo-list b { display: block; font-family: var(--font-display); font-size: 19px; font-weight: 400; line-height: 1.2; overflow-wrap: anywhere; }
-.repo-list p { margin-top: 6px; max-width: 54ch; color: var(--ink-body); font-size: var(--t-small); line-height: 1.5; }
-.repo-list .file { margin-top: 6px; }
-.repo-list__link { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; margin-top: 2px; font-size: var(--t-small); color: var(--p-ink); text-decoration: none; }
-.repo-list__link::after { content: "\2192"; display: inline-block; transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1); }
-.repo-list__link:hover { color: var(--p-accent); }
-.repo-list__link:hover::after { transform: translateX(3px); }
-.repo-rest { margin-top: 14px; max-width: 46ch; color: var(--p-muted); font-size: var(--t-small); line-height: 1.55; }
-.repo-rest .link { font-size: var(--t-small); }
-
-/* ---------- education ---------- */
-.edu__school { font-family: var(--font-display); font-size: clamp(24px, 2vw, 30px); line-height: 1.1; letter-spacing: -0.02em; }
-.edu__row { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 2px 18px; padding-block: 12px; border-top: 1px solid var(--hair); font-size: var(--t-body); }
-.edu__row:first-child { border-top: 0; padding-top: 0; }
-.edu__row dt { color: var(--p-muted); }
-.edu__row dd { margin: 0; }
-.edu-list { margin-top: 22px; }
-
-/* ---------- objective ---------- */
-.statement { display: grid; align-content: center; }
-.statement .mo-wh__text { font-size: clamp(26px, 3vw, 46px); line-height: 1.14; max-width: 26ch; letter-spacing: -0.022em; }
-.statement .t-label { color: var(--p-inv-muted); margin-bottom: var(--s-5); }
-.statement__note { margin-top: var(--s-6); max-width: 50ch; color: #c9c7c0; font-size: var(--t-lead); line-height: 1.5; }
-.statement .btn { margin-top: var(--s-6); width: fit-content; }
-
-/* ---------- closing ---------- */
-.close__mail { display: inline-flex; align-items: center; min-height: 44px; margin-top: 6px; font-family: var(--font-display); font-size: clamp(20px, 2.2vw, 36px); line-height: 1.1; letter-spacing: -0.02em; text-decoration: none; border-bottom: 1px solid color-mix(in srgb, currentColor 35%, transparent); overflow-wrap: anywhere; }
-.close__mail:hover { border-bottom-color: currentColor; }
-.close__note { margin-top: 14px; max-width: 40ch; color: var(--ink-body); font-size: var(--t-small); line-height: 1.55; }
-.close__ready { margin-bottom: 18px; color: var(--p-muted); font-size: var(--t-small); }
-.closing__cols { align-items: start; }
-footer.closing > .wrap { align-content: center; justify-content: flex-end; padding-bottom: clamp(36px, 5vh, 64px); row-gap: clamp(28px, 4vw, 48px); }
-.closing__links { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 24px; }
-.footer__legal { color: var(--p-muted); }
-footer .link { color: var(--p-ink); }
-.hours :is(dt, dd) { overflow-wrap: anywhere; }
-.ui-code__hint { min-width: 0; }
-.ui-code__hint span { min-width: 0; overflow-wrap: anywhere; }
-
-/* ---------- nav current ---------- */
-.nav__link[aria-current="true"] { color: var(--p-ink); font-weight: 600; }
-.nav__link[aria-current="true"]::after { transform: scaleX(1); }
-
-/* hero and footer sit on the optical centre, not the top edge */
-@media (min-width: 1024px) {
-  main > .hero > .wrap { grid-template-rows: auto; align-content: center; }
-  .hero__grid { align-items: center; }
-}
-footer.closing > .wrap { grid-template-rows: auto auto; align-content: center; }
-
-/* ---------- responsive ---------- */
-@media (max-width: 1023px) {
-  .hero__copy { grid-column: 1 / -1; }
-  .hero__figure { grid-column: 1 / -1; }
-  .split__a, .split__b, .split__half-a, .split__half-b { grid-column: 1 / -1; }
-  .role-grid { grid-template-columns: 1fr; }
-  .part { grid-template-columns: 1fr; }
-  .part > li:nth-child(2) { border-top: 1px solid var(--hair); padding-top: 16px; }
-  .ps { grid-template-columns: 1fr; }
-  .ps > div + div { margin-top: 20px; }
-}
-@media (max-width: 767px) {
-  .hero__cta { margin-top: 20px; }
-  .hero__links { flex-direction: column; gap: 4px; }
-  .profile > div { grid-template-columns: 1fr; gap: 1px; }
-  .edu__row { grid-template-columns: 1fr; gap: 1px; }
-  .course > div { grid-template-columns: 1fr; gap: 2px; }
-}
-@media (max-width: 639px) {
-  .proj-code .ui-code { overflow: visible; }
-  .proj-code .ui-code__pre { white-space: pre-wrap; overflow-wrap: anywhere; overflow-x: visible; }
-  .proj-code .ui-code__ln { display: block; white-space: pre-wrap; overflow-wrap: anywhere; word-break: break-word; }
-  .hero__figure { display: block; margin-top: 4px; }
-  .hero__figure img { aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 0; }
-  .ui-files__status { display: none; }
-  .ui-code__hint span { overflow-wrap: anywhere; }
-  .fig { font-size: 22px; }
-  .hero__meta { font-size: 12px; line-height: 1.45; margin-top: 16px; padding-top: 12px; }
-  .ui-doc { padding-right: 0; }
-  .ui-doc__note { position: static; width: auto; margin-top: 12px; transform: none; }
-  .hero__lead { font-size: var(--t-small); }
-  .hero__tagline { font-size: 14px; }
-  h1 { font-size: 28px; }
-  #hero-h { font-size: 30px; line-height: 1.06; }
-  #hero-h .h1__what { font-size: 15px; margin-top: 8px; }
-  .hero__links { flex-direction: row; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; }
-  .hero__kicker { font-size: 11px; }
-  .hero__cta { margin-top: 16px; }
-  .hero__cta .btn--secondary { background: transparent; border-color: var(--hair); text-decoration: none; }
-  .hero__links { margin-top: 12px; }
-  .ui-files__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .ui-file { height: 96px; padding-top: 12px; }
-  .ui-file__icon { width: 32px; height: 32px; margin-bottom: 6px; border-radius: 8px; }
-  .ui-file__icon :is(.ui-brand, img) { width: 18px; height: 18px; }
-  .ui-file__icon .ui-file__glyph { width: 18px; height: 18px; }
-  .ui-file__name { font-size: 11px; line-height: 13px; white-space: normal; overflow: visible; overflow-wrap: anywhere; word-break: break-word; }
-  .ui-file__kind { font-size: 10.5px; line-height: 12px; }
-  .files-lead { display: none; }
-  .part > li { padding-block: 11px; }
-  .part p { font-size: 13px; line-height: 1.45; }
-  .ps { margin-top: 18px; }
-  .ps p { font-size: 13px; line-height: 1.45; }
-  .detail-shot { margin-top: 18px; }
-  .role-card { padding: 13px 15px; }
-  .section-head { margin-bottom: 24px; }
-}
-</style>
-<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/portfolio/tokens.css">
+<link rel="stylesheet" href="assets/portfolio/base.css">
+<link rel="stylesheet" href="assets/portfolio/home.css">
 <link rel="modulepreload" href="assets/moments/moments.js">
 <link rel="modulepreload" href="assets/moments/lib.js">
-<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Nguyễn Trường Sơn",
-  "jobTitle": "Software Engineering Student",
-  "description": "Sinh viên Công nghệ phần mềm tại Đại học Nha Trang. Backend PHP và JavaScript, định hướng .NET.",
-  "email": "mailto:son.nt.65cntt@ntu.edu.vn",
-  "url": "https://son0778713447-beep.github.io/cv/",
-  "address": { "@type": "PostalAddress", "addressLocality": "Nha Trang", "addressRegion": "Khánh Hòa", "addressCountry": "VN" },
-  "sameAs": ["https://github.com/son0778713447-beep"],
-  "knowsAbout": ["PHP", "JavaScript", "MySQL", "C#", "Java", "SQL Server", "Git"]
-}
-</script>
+<link rel="modulepreload" href="assets/moments/cursor-spotlight/moment.js">
+<link rel="modulepreload" href="assets/moments/counter-rolls/moment.js">
 </head>
 <body>
-<!-- type: service
-     deal: hero split, nav nav, close close-type, buttons solid, mark initial
-     palette stone-blueprint (warm stone ground, blue accent)
-     type source-serif / libre-franklin
-     moments: word-highlight in #muc-tieu, on the second ink band
-     grounds: stone, surface, stone, surface, ink, stone, surface, stone, ink, surface -->
-
+<a class="skip" href="#main">Bỏ qua điều hướng</a>
 <header class="nav">
-  <div class="wrap nav__bar">
-    <a class="skip-link" href="#top">Tới nội dung</a>
-    <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">S</span>Trường Sơn</a>
-    <nav class="nav__links" aria-label="Chính">
-      <div class="nav__item"><a class="nav__link" href="#kinh-nghiem">Kinh nghiệm</a></div>
-      <div class="nav__item"><a class="nav__link" href="#gioi-thieu">Giới thiệu</a></div>
-      <div class="nav__item"><a class="nav__link" href="#ky-nang">Kỹ năng</a></div>
-      <div class="nav__item"><a class="nav__link" href="#du-an">Dự án</a></div>
-      <div class="nav__item"><a class="nav__link" href="#lien-he">Liên hệ</a></div>
+  <div class="wrap nav__inner">
+    <a class="brand" href="index.html"><span class="brand__mark">S.</span><span>Trường Sơn</span></a>
+    <nav class="nav__links" id="nav-menu" aria-label="Chính">
+      <a href="#du-an">Dự án</a>
+      <a href="#kinh-nghiem">Kinh nghiệm</a>
+      <a href="#ky-nang">Kỹ năng</a>
+      <a href="#lien-he">Liên hệ</a>
+      <a class="nav__cv" href="cv.pdf">Tải CV</a>
     </nav>
-    <div class="nav__actions">
-      <a class="btn btn--primary" href="cv.pdf" download>Tải CV</a>
-    </div>
-    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
+    <a class="btn btn--small" href="cv.pdf">Tải CV <span class="arrow">↓</span></a>
+    <button class="nav__toggle" type="button" aria-label="Mở menu" aria-controls="nav-menu" aria-expanded="false">Menu</button>
   </div>
 </header>
 
-<main id="top">
-  <section class="hero" data-enter aria-labelledby="hero-h">
-    <div class="wrap"><div class="hero-text hero__grid">
+<main id="main" tabindex="-1">
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap hero__grid">
       <div class="hero__copy">
-        <h1 id="hero-h">Nguyễn Trường Sơn.<span class="h1__what">Software Engineering Student</span></h1>
-        <p class="hero__tagline">Aspiring Software Developer | C# / .NET &amp; Web Development</p>
-        <p class="hero__lead">Sinh viên Công nghệ phần mềm tại Đại học Nha Trang, GPA 3.05/4.0 cuối năm ba. Đang thực tập .NET tại Sweetsoft, kỳ bảy tuần. Trước đó tôi viết module tìm kiếm cho một hệ thống đặt phòng của nhóm ba người.</p>
-        <div class="btn-row hero__cta">
-          <a class="btn btn--primary" href="#du-an">Xem dự án</a>
-          <a class="btn btn--secondary" href="cv.pdf" download>Tải CV</a>
+        <p class="mono eyebrow rv-rise" style="--rv-delay:80ms">Software Engineering Student · Nha Trang</p>
+        <h1 id="hero-h" data-rv="heading">
+          <span class="h1__first"><span class="mo-w"><span class="mo-i" style="--rv-w:0;--rv-l:0">Nguyễn</span></span></span>
+          <span class="h1__last"><span class="mo-w"><span class="mo-i" style="--rv-w:0;--rv-l:1">Trường</span></span> <span class="mo-w"><span class="mo-i" style="--rv-w:1;--rv-l:1">Sơn<span class="dot">.</span></span></span></span>
+        </h1>
+        <p class="hero__sub rv-rise" style="--rv-delay:420ms">Backend developer. PHP, JavaScript, đang chuyển sang .NET.</p>
+        <p class="hero__lead rv-rise" style="--rv-delay:500ms">Sinh viên Công nghệ phần mềm tại Đại học Nha Trang. Đang thực tập .NET tại Sweetsoft. Tôi viết service, giữ dữ liệu nhất quán và kiểm thử ở tầng tích hợp.</p>
+        <div class="hero__actions rv-rise" style="--rv-delay:580ms">
+          <a class="btn btn--primary" href="#du-an">Xem dự án <span class="arrow">→</span></a>
+          <a class="btn btn--ghost" href="cv.pdf">Tải CV <span class="arrow">↓</span></a>
         </div>
-        <p class="hero__links">
-          <a class="link" href="mailto:son.nt.65cntt@ntu.edu.vn">son.nt.65cntt@ntu.edu.vn</a>
-          <a class="link" href="https://github.com/son0778713447-beep">github.com/son0778713447-beep</a>
-        </p>
-        <p class="hero__meta">Ảnh bên cạnh là bản chạy thử của đồ án với dữ liệu mẫu, không phải dữ liệu khách thật.</p>
+        <div class="hero__meta rv-rise" style="--rv-delay:660ms">
+          <a href="mailto:son.nt.65cntt@ntu.edu.vn">son.nt.65cntt@ntu.edu.vn</a>
+          <span class="sep">/</span>
+          <a href="https://github.com/son0778713447-beep">github.com/son0778713447-beep</a>
+        </div>
+        <div class="status rv-rise" style="--rv-delay:740ms"><span class="status__dot"></span> Đang thực tập .NET tại Sweetsoft <span class="sep">·</span> Tuần 1/7</div>
       </div>
-      <div class="hero__figure">
-        <figure class="shot">
-          <img src="project/hero-search.png" width="1440" height="1080" srcset="project/hero-search-800.png 800w, project/hero-search.png 1440w" sizes="(max-width: 1023px) 92vw, 519px" alt="Trang kết quả tìm kiếm của đồ án: form chọn thành phố và ngày, cột bộ lọc bên trái, danh sách cơ sở lưu trú kèm điểm đánh giá và tổng giá.">
+
+      <div class="hero__visual rv-rise" style="--rv-delay:300ms" data-moment="cursor-spotlight" data-moment-opts='{"rest":[0.72,0.28],"radius":420}'>
+        <figure class="browser browser--hero">
+          <div class="browser__bar">
+            <span class="browser__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="browser__url">systemroombooking.local/search</span>
+            <span class="browser__tag">LIVE DEMO</span>
+          </div>
+          <div class="browser__body">
+            <img src="project/hero-search.png" srcset="project/hero-search-800.png 800w, project/hero-search.png 1440w" sizes="(max-width: 1023px) 92vw, 45vw" width="1440" height="1080" fetchpriority="high" decoding="async" alt="Trang kết quả tìm kiếm của đồ án với bộ lọc thành phố, ngày và danh sách cơ sở lưu trú.">
+          </div>
         </figure>
-      </div>
-    </div></div>
-  </section>
-
-  <section class="section band--surface" id="kinh-nghiem" aria-labelledby="kinh-nghiem-h" style="--h: 0.6; --hm: 0.55">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="kinh-nghiem-h">Kinh nghiệm</h2>
-      </div>
-      <div class="split">
-        <div class="split__a">
-          <p class="exp__org">Sweetsoft</p>
-          <dl class="exp__list">
-            <div class="exp__row"><dt>Vị trí</dt><dd>Thực tập .NET</dd></div>
-            <div class="exp__row"><dt>Bắt đầu</dt><dd>11/2026</dd></div>
-            <div class="exp__row"><dt>Độ dài</dt><dd>Bảy tuần</dd></div>
-          </dl>
+        <div class="float float--bottom">
+          <span class="float__num">11</span>
+          <span class="float__label">tệp · 1.856 dòng<br>phần tôi viết</span>
         </div>
-        <div class="split__b">
-          <p class="exp__lead">Kỳ thực tập .NET bảy tuần tại Sweetsoft, bắt đầu tháng 11/2026. Tuần đầu tiên đang diễn ra.</p>
-          <p class="exp__week">Tuần <b>1</b> trên 7</p>
-          <ol class="weeks" aria-label="Tiến độ kỳ thực tập: tuần 1 trên 7">
-            <li class="is-now"><span class="weeks__n">1</span></li>
-            <li><span class="weeks__n">2</span></li>
-            <li><span class="weeks__n">3</span></li>
-            <li><span class="weeks__n">4</span></li>
-            <li><span class="weeks__n">5</span></li>
-            <li><span class="weeks__n">6</span></li>
-            <li><span class="weeks__n">7</span></li>
-          </ol>
-          <p class="exp__note">Dự án đầu tiên đang ở tuần một. Chưa có kết quả nào để trình bày, nên phần này chỉ ghi đúng những gì đã xảy ra.</p>
-        </div>
+        <p class="hero__caption">Bản chạy thử với dữ liệu mẫu, không phải dữ liệu khách thật.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="section" id="gioi-thieu" aria-labelledby="gioi-thieu-h" style="--h: 1; --hm: 2">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="gioi-thieu-h">Giới thiệu</h2>
-      </div>
-      <div class="split">
-        <div class="split__a about">
-          <p>Tôi học C#, Java, PHP và C/C++ ở trường, cùng cơ sở dữ liệu quan hệ và cấu trúc dữ liệu. Định hướng backend: viết service, giữ dữ liệu nhất quán, kiểm thử ở tầng tích hợp.</p>
-          <p>Đồ án SystemRoomBookingManagement dạy tôi ba thứ. Một module chỉ đọc dữ liệu của module khác qua hợp đồng, không đụng thẳng vào bảng. Tồn phòng phải kiểm tra ở từng đêm, không phải ở đầu và cuối kỳ nghỉ. Cùng một dữ liệu đầu vào phải cho ra cùng một kết quả, nếu không thì không viết được test.</p>
-          <dl class="profile">
-            <div><dt>Trường</dt><dd>Đại học Nha Trang</dd></div>
-            <div><dt>Ngành</dt><dd>Công nghệ phần mềm</dd></div>
-            <div><dt>GPA</dt><dd>3.05 / 4.0 (cuối năm 3)</dd></div>
-            <div><dt>Địa điểm</dt><dd>Nha Trang, Khánh Hòa</dd></div>
-            <div><dt>Hiện tại</dt><dd>Thực tập .NET, Sweetsoft</dd></div>
-          </dl>
-        </div>
-        <div class="split__b">
-          <p class="files-lead">Toàn bộ phần tôi viết trong module tìm kiếm: chuẩn hoá truy vấn, đọc catalog, phân bổ phòng, hai route công khai, giao diện kết quả và bảy tệp kiểm thử.</p>
-          <ul class="filelist">
-            <li><span class="filelist__name">SearchCriteriaFactory</span><span class="filelist__kind">PHP</span></li>
-            <li><span class="filelist__name">SearchCatalogRepository</span><span class="filelist__kind">PHP</span></li>
-            <li><span class="filelist__name">DeterministicRoomAllocator</span><span class="filelist__kind">PHP</span></li>
-            <li><span class="filelist__name">PropertyAllocationService</span><span class="filelist__kind">PHP</span></li>
-            <li><span class="filelist__name">PropertyAvailabilityService</span><span class="filelist__kind">PHP</span></li>
-            <li><span class="filelist__name">SearchService</span><span class="filelist__kind">PHP</span></li>
-            <li><span class="filelist__name">PublicSearchController</span><span class="filelist__kind">PHP</span></li>
-            <li><span class="filelist__name">search.js</span><span class="filelist__kind">JavaScript</span></li>
-            <li><span class="filelist__name">search/index.php</span><span class="filelist__kind">View</span></li>
-            <li><span class="filelist__name">show.php</span><span class="filelist__kind">View</span></li>
-            <li><span class="filelist__name">SearchQueryPlanTest</span><span class="filelist__kind">PHPUnit</span></li>
-          </ul>
-          <p class="filelist__meta">11 tệp · 1.623 dòng · 7 tệp kiểm thử</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section band--surface" id="ky-nang" aria-labelledby="ky-nang-h" style="--h: 1; --hm: 2">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="ky-nang-h">Kỹ năng</h2>
-      </div>
-      <div class="split">
-        <div class="split__a">
-          <p class="legend"><span><i class="sk-mark" aria-hidden="true"></i>Đã dùng trong đồ án</span><span><i class="sk-mark sk-mark--learned" aria-hidden="true"></i>Đã học trên lớp</span></p>
-          <div class="sk-list">
-            <article class="sk-row">
-              <h3>Ngôn ngữ lập trình</h3>
-              <p class="sk-items"><span><i class="sk-mark" aria-hidden="true"></i>PHP</span><span><i class="sk-mark" aria-hidden="true"></i>JavaScript</span><span class="is-learned"><i class="sk-mark sk-mark--learned" aria-hidden="true"></i>C#</span><span class="is-learned"><i class="sk-mark sk-mark--learned" aria-hidden="true"></i>Java</span><span class="is-learned"><i class="sk-mark sk-mark--learned" aria-hidden="true"></i>C/C++</span></p>
-            </article>
-            <article class="sk-row">
-              <h3>Phát triển web</h3>
-              <p class="sk-items"><span><i class="sk-mark" aria-hidden="true"></i>HTML</span><span><i class="sk-mark" aria-hidden="true"></i>CSS</span><span><i class="sk-mark" aria-hidden="true"></i>DOM &amp; fetch</span><span><i class="sk-mark" aria-hidden="true"></i>Route và controller</span></p>
-            </article>
-            <article class="sk-row">
-              <h3>Cơ sở dữ liệu</h3>
-              <p class="sk-items"><span><i class="sk-mark" aria-hidden="true"></i>MySQL</span><span class="is-learned"><i class="sk-mark sk-mark--learned" aria-hidden="true"></i>SQL Server</span><span><i class="sk-mark" aria-hidden="true"></i>Truy vấn có tham số</span><span><i class="sk-mark" aria-hidden="true"></i>Chỉ mục tổng hợp</span></p>
-            </article>
-            <article class="sk-row">
-              <h3>Công cụ</h3>
-              <p class="sk-items"><span><i class="sk-mark" aria-hidden="true"></i>Git</span><span><i class="sk-mark" aria-hidden="true"></i>GitHub</span><span><i class="sk-mark" aria-hidden="true"></i>Composer</span><span><i class="sk-mark" aria-hidden="true"></i>PHPUnit</span><span><i class="sk-mark" aria-hidden="true"></i>VS Code</span></p>
-            </article>
-          </div>
-        </div>
-        <div class="split__b">
-          <div class="proj-code">
-            <div class="ui ui-panel ui-code" data-ui="code">
-              <div class="ui-code__tabs">
-                <span class="ui-code__tab is-on"><i class="ui-code__lang">PHP</i>DeterministicRoomAllocator.php</span>
-                <span class="ui-spacer"></span>
-              </div>
-              <pre class="ui-code__pre"><code><span class="ui-code__ln" data-n="76">$walk = <span class="k">function</span> (</span>
-<span class="ui-code__ln" data-n="77">    <span class="k">int</span> $partyIndex,</span>
-<span class="ui-code__ln" data-n="78">    <span class="k">array</span> $remaining,</span>
-<span class="ui-code__ln" data-n="79">    <span class="k">array</span> $selected,</span>
-<span class="ui-code__ln" data-n="80">    <span class="k">int</span> $totalAmount,</span>
-<span class="ui-code__ln" data-n="81">) <span class="k">use</span> (&amp;$walk, &amp;$best, $parties, $candidates): <span class="k">void</span> {</span>
-<span class="ui-code__ln" data-n="82">    <span class="k">if</span> ($bestAmount !== <span class="k">null</span> &amp;&amp; $totalAmount &gt; $bestAmount) {</span>
-<span class="ui-code__ln" data-n="83">        <span class="k">return</span>;</span>
-<span class="ui-code__ln" data-n="84">    }</span>
-<span class="ui-code__ln" data-n="85">    <span class="k">if</span> ($partyIndex === <span class="f">count</span>($parties)) {</span>
-<span class="ui-code__ln" data-n="86">        $tuple = $this-&gt;<span class="f">selectedTuple</span>($selected);</span>
-<span class="ui-code__ln is-mark" data-n="87">        <span class="k">if</span> ($bestAmount === <span class="k">null</span> || $totalAmount &lt; $bestAmount</span>
-<span class="ui-code__ln" data-n="88">            || ($totalAmount === $bestAmount &amp;&amp; $tuple &lt; $bestTuple)) {</span>
-<span class="ui-code__ln" data-n="89">            $best = $selected;</span>
-<span class="ui-code__ln" data-n="90">            $bestAmount = $totalAmount;</span>
-<span class="ui-code__ln" data-n="91">            $bestTuple = $tuple;</span>
-<span class="ui-code__ln" data-n="92">        }</span></code></pre>
-              <div class="ui-code__hint" data-code-hint><span class="ui-dot"></span><span data-code-text>DeterministicRoomAllocator.php, dòng 76–92: cắt nhánh và so hoà.</span></div>
-            </div>
-          </div>
-          <div class="note-panel">
-            <h3>Về bốn ngôn ngữ</h3>
-            <p>PHP và JavaScript là hai ngôn ngữ tôi đã dùng để làm ra một hệ thống chạy được: truy vấn có tham số, route, controller, kiểm thử tích hợp trên MySQL.</p>
-            <p>C# và Java tôi học trên lớp. C# đang chuyển sang nhóm dùng thật từ kỳ thực tập ở Sweetsoft, nhưng mới tuần đầu. SQL Server vẫn ở nhóm đã học; cơ sở dữ liệu tôi làm thật là MySQL.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section band--ink p-head" id="du-an" aria-labelledby="du-an-h" style="--h: 2; --hm: 2">
-    <div class="wrap">
-      <h2 id="du-an-h">Dự án</h2>
-      <p class="p-repo">SystemRoomBookingManagement · nhóm ba người · tôi phụ trách module tìm kiếm</p>
-      <p class="p-tech"><span>PHP 8.2</span><span>MySQL</span><span>PDO</span><span>Composer</span><span>PHPUnit 11</span><span>JavaScript</span><span>HTML/CSS</span><span>Git</span></p>
-      <p class="p-lead">Mini OTA cho TP.HCM: khách tìm chỗ theo ngày và số khách, đối tác đăng cơ sở và giá, quản trị duyệt cơ sở trước khi lên sàn. Tôi viết toàn bộ phần tìm kiếm, từ chuẩn hoá truy vấn tới phân bổ phòng và giao diện kết quả.</p>
-      <p class="p-facts">Hệ thống có <b>8 module nghiệp vụ</b> và <b>28 bảng</b> trong cơ sở dữ liệu. Phần tôi viết là <b>11 tệp, 1.623 dòng</b>, kèm <b>7 tệp kiểm thử</b> với 9 bài unit và 18 bài tích hợp.</p>
-      <figure class="p-shot">
-        <img src="project/search.png" width="1440" height="800" srcset="project/search-800.png 800w, project/search.png 1440w" sizes="(max-width: 1023px) 92vw, 1280px" alt="Trang kết quả tìm kiếm: bộ lọc theo giá, cách thanh toán, loại chỗ nghỉ và tiện ích; mỗi thẻ hiển thị số phòng được phân bổ, tổng giá ba đêm và thời điểm thanh toán.">
-        <figcaption class="p-cap">Ảnh chụp bản chạy thử trên máy local với dữ liệu mẫu 30 cơ sở và 120 loại phòng — dữ liệu demo, không phải dữ liệu khách thật.</figcaption>
-      </figure>
-      <div class="role-grid">
-        <div class="role-card">
-          <b>Khách</b><span>Tìm theo thành phố, ngày và số khách; so sánh tổng giá đã gồm thuế và phí trước khi chọn phòng.</span>
-        </div>
-        <div class="role-card">
-          <b>Đối tác</b><span>Quản lý cơ sở, loại phòng, sản phẩm, giá theo ngày và tồn, giới hạn trong tổ chức của mình.</span>
-        </div>
-        <div class="role-card">
-          <b>Quản trị</b><span>Duyệt cơ sở trước khi lên sàn, theo dõi đơn đặt và nhật ký thao tác trên cùng một cơ sở dữ liệu.</span>
-        </div>
-      </div>
-      <div class="p-cta">
-        <a class="btn btn--primary" href="https://github.com/son0778713447-beep/SystemRoomBookingManagement">Xem mã nguồn trên GitHub</a>
-        <a class="link" href="#du-an-chi-tiet">Phần tôi viết</a>
-        <a class="link" href="#du-an-khac">Dự án khác</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="du-an-chi-tiet" aria-labelledby="chi-tiet-h" style="--h: 2; --hm: 2">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="chi-tiet-h">Phần tôi viết</h2>
-        <p class="section-meta">11 tệp · 1.623 dòng · 7 tệp kiểm thử</p>
-      </div>
-      <ul class="part">
-        <li>
-          <b>Chuẩn hoá truy vấn</b>
-          <p>Đọc query string, chặn ở mức tối đa 5 phòng, 10 người lớn và 30 đêm; mọi bộ lọc chỉ nhận giá trị trong danh sách cho phép, sai thì báo lỗi thay vì đoán.</p>
-          <span class="file">src/Modules/Search/Application/SearchCriteriaFactory.php</span>
-        </li>
-        <li>
-          <b>Đọc catalog</b>
-          <p>Lấy cơ sở đang hoạt động tại TP.HCM, sản phẩm đang mở bán, kèm tồn và giá từng đêm, gom theo lô để không phát sinh truy vấn N+1.</p>
-          <span class="file">src/Modules/Search/Infrastructure/SearchCatalogRepository.php</span>
-        </li>
-        <li>
-          <b>Phân bổ phòng</b>
-          <p>Thử tối đa hai nhánh theo thời điểm thanh toán, cắt nhánh khi tổng tiền đã vượt phương án tốt nhất; hoà giá thì so tuple (loại phòng, sản phẩm) để kết quả lặp lại được.</p>
-          <span class="file">src/Modules/Search/Application/DeterministicRoomAllocator.php</span>
-        </li>
-        <li>
-          <b>Giữ giá khớp giữa hai trang</b>
-          <p>Trang kết quả và trang chi tiết dùng chung bộ tính giá, bộ phân bổ và một fingerprint. Mở chi tiết mà fingerprint lệch thì trả <code>selectionChanged</code> kèm lý do.</p>
-          <span class="file">src/Modules/Search/Application/PropertyAvailabilityService.php</span>
-        </li>
-        <li>
-          <b>Giao diện và route</b>
-          <p>Hai route công khai <code>GET /search</code> và <code>GET /properties/{slug}</code>, form tìm nhiều phòng, và đoạn JavaScript thêm bớt phòng không cần tải lại trang.</p>
-          <span class="file">src/Modules/Search/Http/PublicSearchController.php</span>
-        </li>
-        <li>
-          <b>Kiểm thử</b>
-          <p>Chín bài unit và mười tám bài tích hợp, 805 assertion, chạy trên MySQL thật, gồm cả bài kiểm tra kế hoạch truy vấn để chắc rằng chỉ mục tổng hợp được dùng.</p>
-          <span class="file">tests/Unit/Modules/Search · tests/Integration/Modules/Search</span>
-        </li>
-      </ul>
-      <div class="ps">
-        <div>
-          <h3>Vấn đề</h3>
-          <p>Giá và tồn phòng nằm rải ở ba module khác nhau. Nếu trang kết quả tự tính giá theo cách riêng, khách sẽ thấy một con số trong danh sách và một con số khác khi mở chi tiết. Lỗi chỉ lộ ra khi có người thật bấm vào.</p>
-        </div>
-        <div>
-          <h3>Cách giải quyết</h3>
-          <p>Module tìm kiếm chỉ đọc, không sở hữu bảng nào. Nó dựng snapshot cho từng cơ sở, tính giá bằng đúng bộ calculator của module thương mại, gắn fingerprint, rồi trang chi tiết đọc lại tồn hiện hành thay vì tin response cũ.</p>
-        </div>
-      </div>
-      <figure class="detail-shot">
-        <img src="project/detail.png" width="1440" height="900" srcset="project/detail-800.png 800w, project/detail.png 1440w" sizes="(max-width: 1023px) 92vw, 1280px" alt="Trang chi tiết cơ sở lưu trú: ảnh, điểm đánh giá, tiện ích, hai lựa chọn thời điểm thanh toán kèm tổng giá khác nhau và nút chọn phòng.">
-      </figure>
-    </div>
-  </section>
-
-  <section class="section band--surface" id="du-an-khac" aria-labelledby="du-an-khac-h" style="--h: 1; --hm: 2">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="du-an-khac-h">Dự án khác</h2>
-      </div>
-      <div class="split">
-        <div class="split__a">
-          <p>Ba kho dưới đây không nằm trong đồ án nhóm. Tôi để nguyên vì chúng cho thấy chặng đường: Java căn bản, rồi Android, rồi PHP và cơ sở dữ liệu.</p>
-          <p class="repo-rest">Còn lại trên GitHub: <a class="link" href="https://github.com/son0778713447-beep/65133051-JavaProgramming">65133051-JavaProgramming</a> (Hello World và Lab01, bốn bài Java đầu tiên) và kho của chính trang này.</p>
-        </div>
-        <div class="split__b">
-          <ul class="repo-list">
-            <li>
-              <b>65133051-AppQuanLyChiTieu</b>
-              <p>Ứng dụng quản lý chi tiêu trên Android: đăng nhập bằng Firebase Auth, giao dịch lưu trên Firestore, báo cáo theo danh mục vẽ bằng MPAndroidChart, lịch đánh dấu ngày có giao dịch. Viết theo MVVM, ViewModel tách khỏi Activity và Fragment.</p>
-              <span class="file">Java · Android · Firebase Auth, Firestore · MPAndroidChart · 13 tệp · tháng 5–6/2026</span>
-              <a class="repo-list__link" href="https://github.com/son0778713447-beep/65133051-AppQuanLyChiTieu">Mở kho</a>
-            </li>
-            <li>
-              <b>65133051-AndroidProgramming</b>
-              <p>Mười tám ứng dụng nhỏ trong học phần Lập trình Android: intent, fragment tĩnh và động, ListView, RecyclerView, xử lý sự kiện, một bản demo Firebase. Mỗi thư mục là một bài, mở ra chạy được riêng.</p>
-              <span class="file">Java · Android · 19 thư mục, 18 MainActivity · tháng 3–5/2026</span>
-              <a class="repo-list__link" href="https://github.com/son0778713447-beep/65133051-AndroidProgramming">Mở kho</a>
-            </li>
-            <li>
-              <b>MaNguonMo_CNTT2</b>
-              <p>Bài tập PHP: bảy form xử lý dữ liệu gửi lên, một nhóm bài mảng có chọn ảnh theo dữ liệu, và bài đọc ghi tệp. Ba mươi bốn tệp, không dùng framework.</p>
-              <span class="file">PHP · HTML · 34 tệp · tháng 9–10/2026</span>
-              <a class="repo-list__link" href="https://github.com/son0778713447-beep/MaNguonMo_CNTT2">Mở kho</a>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="hoc-van" aria-labelledby="hoc-van-h" style="--h: 1; --hm: 2">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="hoc-van-h">Học vấn</h2>
-      </div>
-      <div class="split">
-        <div class="split__a">
-          <p class="edu__school">Đại học Nha Trang</p>
-          <dl class="edu-list">
-            <div class="edu__row"><dt>Ngành</dt><dd>Công nghệ phần mềm</dd></div>
-            <div class="edu__row"><dt>GPA</dt><dd><span class="fig">3.05</span> <span class="muted">/ 4.0 · cuối năm 3</span></dd></div>
-            <div class="edu__row"><dt>Định hướng</dt><dd>Backend, .NET, phát triển web</dd></div>
-            <div class="edu__row"><dt>Đồ án</dt><dd>SystemRoomBookingManagement, nhóm ba người, tôi phụ trách module tìm kiếm</dd></div>
-            <div class="edu__row"><dt>Hiện tại</dt><dd>Thực tập .NET tại Sweetsoft, từ 11/2026</dd></div>
-          </dl>
-        </div>
-        <div class="split__b">
-          <h3 class="course-h">Học phần đã học</h3>
-          <dl class="course">
-            <div><dt>Ngôn ngữ và nền tảng</dt><dd>C#, Java, C/C++, cấu trúc dữ liệu và giải thuật</dd></div>
-            <div><dt>Dữ liệu</dt><dd>Cơ sở dữ liệu quan hệ, đại số quan hệ, thiết kế lược đồ, SQL Server và MySQL</dd></div>
-            <div><dt>Phần mềm</dt><dd>Phân tích thiết kế hệ thống, kiến trúc module, kiểm thử, quy trình phát triển nhóm</dd></div>
-          </dl>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section statement band--ink" id="muc-tieu" data-moment="word-highlight" aria-label="Mục tiêu nghề nghiệp" style="--h: 1; --hm: 1">
-    <div class="wrap">
-      <p class="t-label">Mục tiêu nghề nghiệp</p>
-      <p class="mo-wh__text">Tôi muốn làm ở một nhóm mà mã nguồn được đọc lại, lỗi được ghi lại và mỗi thay đổi đều có người kiểm. Kỳ thực tập ở Sweetsoft là <strong>chỗ bắt đầu</strong>.</p>
-      <p class="statement__note">Mục tiêu: Software Developer, backend hoặc .NET — nơi tôi được viết code chạy thật, đọc code người khác và đi hết một vòng từ commit tới kiểm thử.</p>
-      <a class="btn btn--primary" href="mailto:son.nt.65cntt@ntu.edu.vn">Gửi email<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
     </div>
   </section>
 </main>
 
-<footer class="footer closing band--surface" id="lien-he" aria-labelledby="close-h" style="--h: 1; --hm: 2">
-  <div class="wrap">
-    <div class="closing__cols grid">
-      <div class="span-6">
-        <h2 id="close-h">Liên hệ</h2>
-        <p class="t-lead">Tôi trả lời trong ngày. Câu hỏi về đồ án, buổi phỏng vấn hay một buổi trao đổi kỹ thuật đều được.</p>
-        <a class="close__mail" href="mailto:son.nt.65cntt@ntu.edu.vn">son.nt.65cntt@ntu.edu.vn</a>
-        <p class="close__note">Gửi câu hỏi về đồ án, tôi gửi lại phần code và cách tôi kiểm thử.</p>
-      </div>
-      <div class="span-6 start-7">
-        <dl class="hours">
-          <dt>Trường</dt><dd>Đại học Nha Trang</dd>
-          <dt>Ngành</dt><dd>Công nghệ phần mềm</dd>
-          <dt>Địa chỉ</dt><dd>Nha Trang, Khánh Hòa</dd>
-          <dt>Hiện tại</dt><dd>Thực tập .NET, Sweetsoft</dd>
-          <dt>Phản hồi</dt><dd>Trong ngày, kể cả cuối tuần</dd>
-          <dt>Mã nguồn</dt><dd><a class="link" href="https://github.com/son0778713447-beep/SystemRoomBookingManagement">SystemRoomBookingManagement</a></dd>
-          <dt>Phần tôi viết</dt><dd><a class="link" href="#du-an-chi-tiet">Mười một tệp, 1.623 dòng</a></dd>
-          <dt>Hồ sơ</dt><dd><a class="link" href="cv.pdf" download>CV bản PDF, một trang A4</a></dd>
-          <dt>GitHub</dt><dd><a class="link" href="https://github.com/son0778713447-beep">son0778713447-beep</a></dd>
-        </dl>
-      </div>
-    </div>
-    <div class="closing__links">
-      <div class="footer__legal">
-        <span>&copy; 2026 Nguyễn Trường Sơn</span>
-      </div>
-    </div>
-  </div>
-</footer>
-<nav class="actionbar" aria-label="Liên hệ nhanh">
-  <a class="btn btn--secondary" href="cv.pdf" download>Tải CV</a>
-  <a class="btn btn--primary" href="mailto:son.nt.65cntt@ntu.edu.vn">Gửi email</a>
-</nav>
-<script type="module" src="assets/ui/ui.js"></script>
-<script type="module" src="assets/system.js"></script>
-<script type="module" src="assets/motion/motion.js"></script>
-<script type="module" src="assets/layout/layout.js"></script>
-<script type="module">
-import { startAll } from './assets/ui/ui.js';
-try { startAll(document); } catch (e) { console.error('ui', e); }
-</script>
-<script type="module">
-const links = [...document.querySelectorAll('.nav__link')];
-const secs = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);
-if (secs.length && 'IntersectionObserver' in window) {
-  const seen = new Set();
-  const io = new IntersectionObserver((entries) => {
-    for (const e of entries) {
-      if (e.isIntersecting) seen.add(e.target.id); else seen.delete(e.target.id);
-    }
-    const on = secs.filter((s) => seen.has(s.id)).pop();
-    for (const a of links) {
-      if (on && a.getAttribute('href') === '#' + on.id) a.setAttribute('aria-current', 'true');
-      else a.removeAttribute('aria-current');
-    }
-  }, { rootMargin: '-45% 0px -45% 0px' });
-  for (const s of secs) io.observe(s);
-}
-</script>
+<footer class="footer--solo"><div class="wrap"><span>© 2026 Nguyễn Trường Sơn</span><span>HTML/CSS/JS, không framework.</span></div></footer>
+
+<script type="module" src="assets/portfolio/home.js"></script>
 </body>
 </html>
