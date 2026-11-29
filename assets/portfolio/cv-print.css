@@ -1,0 +1,353 @@
+@page {
+  size: A4;
+  margin: 14mm;
+}
+
+:root {
+  --ink: #1e1b16;
+  --muted: #6b6458;
+  --soft: #4a453d;
+  --paper: #ffffff;
+  --tint: #f5f0e6;
+  --line: #d8d0c0;
+  --accent: #f25c2a;
+  --accent-text: #b83a12;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-text: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-text);
+  font-size: 9.5pt;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  border-bottom: .4pt solid var(--accent-text);
+}
+
+.cv {
+  display: flex;
+  flex-direction: column;
+  width: 182mm;
+  min-height: 269mm;
+  margin: 14mm auto;
+}
+
+/* ---------- header ---------- */
+.cv-head {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 8mm;
+  align-items: end;
+  padding-bottom: 3.6mm;
+  border-bottom: 1.5pt solid var(--accent);
+}
+
+h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 26pt;
+  font-weight: 500;
+  line-height: .98;
+  letter-spacing: -.035em;
+}
+
+.cv-role {
+  margin: 2mm 0 0;
+  font-size: 10pt;
+  font-weight: 500;
+  letter-spacing: -.01em;
+  color: var(--soft);
+}
+
+.cv-contact {
+  display: grid;
+  gap: .5mm;
+  justify-items: end;
+  font-family: var(--font-mono);
+  font-size: 7.2pt;
+  line-height: 1.55;
+  text-align: right;
+  color: var(--soft);
+}
+
+.cv-contact a { border-bottom: 0; }
+.cv-contact a:hover { color: var(--accent-text); }
+
+/* ---------- two columns ---------- */
+.cv-body {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 8mm;
+  margin-top: 5mm;
+  padding-bottom: 8mm;
+}
+
+.cv-sec + .cv-sec { margin-top: 8mm; }
+
+.cv-sec h2 {
+  margin: 0 0 2.2mm;
+  padding-bottom: 1.2mm;
+  border-bottom: .9pt solid var(--accent);
+  font-family: var(--font-display);
+  font-size: 12pt;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: .005em;
+}
+
+.cv-item__top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 3mm;
+}
+
+.cv-item h3 {
+  margin: 0;
+  font-size: 10.5pt;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -.01em;
+}
+
+.cv-mono {
+  font-family: var(--font-mono);
+  font-size: 7.3pt;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.cv-sub {
+  margin: .7mm 0 0;
+  font-size: 9pt;
+  line-height: 1.4;
+  color: var(--soft);
+}
+
+.cv-sub strong { font-weight: 600; color: var(--ink); }
+
+.cv-summary {
+  margin: 0;
+  font-size: 8.8pt;
+  line-height: 1.5;
+  color: var(--soft);
+}
+
+.cv-note {
+  margin: 1mm 0 0;
+  font-size: 8.5pt;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.cv-facts {
+  margin: 1.8mm 0 0;
+  padding: 1.4mm 2mm;
+  border-left: 2pt solid var(--accent);
+  background: var(--tint);
+  font-family: var(--font-mono);
+  font-size: 7.2pt;
+  line-height: 1.5;
+  letter-spacing: .01em;
+}
+
+.cv-list {
+  display: grid;
+  gap: 2mm;
+  margin: 1.8mm 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-list li {
+  position: relative;
+  padding-left: 3.6mm;
+  font-size: 8.7pt;
+  line-height: 1.5;
+}
+
+.cv-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .55em;
+  width: 1.5mm;
+  height: 1.5mm;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.cv-list strong { font-weight: 600; }
+
+.cv-tech {
+  margin: 2mm 0 0;
+  font-family: var(--font-mono);
+  font-size: 7pt;
+  line-height: 1.5;
+  color: var(--soft);
+}
+
+.cv-tech span {
+  margin-right: 1.5mm;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ---------- skills ---------- */
+.cv-skill + .cv-skill { margin-top: 3mm; }
+
+.cv-skill h3 {
+  margin: 0 0 1.1mm;
+  font-family: var(--font-mono);
+  font-size: 7.2pt;
+  font-weight: 500;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--soft);
+}
+
+.cv-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .9mm 1.2mm;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-tags li {
+  padding: .55mm 1.5mm;
+  border: .5pt solid var(--line);
+  border-radius: 999px;
+  font-size: 7.8pt;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.cv-tags li::before {
+  content: "●";
+  margin-right: 1mm;
+  font-size: 5.5pt;
+  color: var(--accent);
+  vertical-align: .1em;
+}
+
+.cv-tags li.learned::before { content: "○"; color: #8d8578; }
+
+.cv-legend {
+  margin: 2.6mm 0 0;
+  font-family: var(--font-mono);
+  font-size: 6.8pt;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.cv-legend span { color: var(--accent); }
+.cv-legend span + span { margin-left: 2mm; color: #8d8578; }
+
+/* ---------- other projects ---------- */
+.cv-repos {
+  display: grid;
+  gap: 2.8mm;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-repos li {
+  font-size: 8.4pt;
+  line-height: 1.42;
+  color: var(--soft);
+}
+
+.cv-repos strong { font-weight: 600; color: var(--ink); }
+.cv-repos a { border-bottom: 0; }
+.cv-repos a:hover strong { color: var(--accent-text); }
+
+/* ---------- links ---------- */
+.cv-links {
+  display: grid;
+  gap: 1.8mm;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-links li {
+  display: grid;
+  grid-template-columns: 17mm minmax(0, 1fr);
+  gap: 2mm;
+  align-items: baseline;
+}
+
+.cv-links span {
+  font-family: var(--font-mono);
+  font-size: 6.6pt;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.cv-links a {
+  font-size: 7.8pt;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- footer ---------- */
+.cv-foot {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6mm;
+  margin-top: auto;
+  padding-top: 2.4mm;
+  border-top: .8pt solid var(--ink);
+}
+
+.cv-foot p {
+  margin: 0;
+  max-width: 138mm;
+  font-size: 8.2pt;
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--soft);
+}
+
+.cv-foot span {
+  font-family: var(--font-mono);
+  font-size: 6.8pt;
+  letter-spacing: .04em;
+  white-space: nowrap;
+  color: var(--muted);
+}
+
+@media print {
+  .cv {
+    width: 182mm;
+    margin: 0 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
