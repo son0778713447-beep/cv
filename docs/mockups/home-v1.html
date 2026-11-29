@@ -945,18 +945,19 @@ h1 {
 
       const io = new IntersectionObserver((entries) => {
         entries.forEach((entry) => {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.add('is-in');
-          io.unobserve(entry.target);
+          if (entry.isIntersecting && entry.intersectionRatio >= 0.1) {
+            entry.target.classList.add('is-in');
+          } else if (!entry.isIntersecting) {
+            entry.target.classList.remove('is-in');
+          }
         });
-      }, { threshold: 0.15 });
+      }, { threshold: [0, 0.1], rootMargin: '0px 0px -4% 0px' });
 
+      const hero = document.querySelector('.hero');
+      if (hero) io.observe(hero);
       document.querySelectorAll('[data-rv="heading"], .rv-rise').forEach((el) => {
         if (!el.closest('.hero')) io.observe(el);
       });
-
-      const hero = document.querySelector('.hero');
-      requestAnimationFrame(() => requestAnimationFrame(() => hero.classList.add('is-in')));
     } catch (err) {
       html.classList.remove('js');
       console.warn('reveal: off', err);

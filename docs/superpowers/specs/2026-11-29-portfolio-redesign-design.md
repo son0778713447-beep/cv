@@ -550,10 +550,11 @@ Mỗi chương: số, tiêu đề, 2–3 câu, một visual, một dòng `Điề
 
 ### Base reveal (không tính là moment)
 
-- Một lớp reveal dùng chung, chạy một lần khi phần tử vào view; hero chạy khi font sẵn sàng.
+- Một lớp reveal dùng chung, chạy khi phần tử vào view; hero chạy khi font sẵn sàng.
 - Heading: tách từng từ, mỗi từ nằm trong mask `overflow: clip`; từ trượt lên từ `translateY(112%) rotate(4deg)` về 0; 950ms, ease `cubic-bezier(.16, 1, .3, 1)`, 42ms/từ, 50ms/dòng.
 - Đoạn/lead/CTA/card: fade-up 18px, 800ms, delay 120–280ms sau heading.
-- Chỉ chạy một lần; không loop; không pin; không animate nav, button hover hay toàn bộ card.
+- Khi phần tử ra khỏi viewport (kéo lên hoặc kéo xuống), gỡ trạng thái `is-in`; lần vào sau chạy lại. Không giữ trạng thái “đã chạy một lần”.
+- Không loop tự động; không pin; không animate nav, button hover hay toàn bộ card.
 - Reduced motion: bỏ toàn bộ mask, nội dung hiện ngay. No-JS: nội dung hiện ngay.
 - Đây là lớp nền, không tính vào giới hạn 2 moment/trang.
 
