@@ -32,7 +32,7 @@
 - Thêm `assets/portfolio/reveal.js` (lớp reveal dùng chung) và `assets/portfolio/demo/hash.js` (FNV-1a dùng chung) ngoài danh sách file trong spec.
 - Nav mobile ẩn link **chỉ khi có `.js`**; no-JS vẫn thấy link. Menu mở full-screen bằng cách thêm `.is-open` vào chính `.nav__links`, không nhân đôi link.
 - Demo có thêm lựa chọn `Cả hai` (mặc định) bên cạnh hai lựa chọn thanh toán bắt buộc, để thấy allocator thử cả hai nhánh.
-- Thuế demo 10% + phí dịch vụ 5% theo spec §8.3; nhãn “Dữ liệu mẫu” hiển thị trong demo và panel.
+- Thuế demo 8% + phí dịch vụ 5%, khớp seed `003_properties.sql` (spec §8.3 đã sửa theo); nhãn “Dữ liệu mẫu” hiển thị trong demo và panel.
 - OG trang chủ: tạo lại `share.png` 1200×630 từ thiết kế mới; OG trang detail dùng `project/search.png` (spec cho phép).
 - `pinned-chapters` là con trực tiếp của `<main>` để khớp selector `main > [data-moment]` của moment.
 - File map dùng đúng 11 tệp cũ với số dòng `Get-Content.Count`, tổng đúng 1.856:
@@ -364,7 +364,7 @@ git commit -m "feat: build compact portfolio homepage"
 
 **Interfaces:**
 - Produces: `fnv1a32(input: string) -> number` (unsigned 32-bit) and `unit(seed: string) -> number` in `[0,1)` from `hash.js`.
-- Produces: `ROOM_TYPES`, `TAX_RATE = 0.10`, `SERVICE_FEE_RATE = 0.05`, `buildDataset() -> Property[]`, `inventoryFor(propertyId, roomTypeId, isoDate) -> number` from `data.js`.
+- Produces: `ROOM_TYPES`, `TAX_RATE = 0.08`, `SERVICE_FEE_RATE = 0.05`, `buildDataset() -> Property[]`, `inventoryFor(propertyId, roomTypeId, isoDate) -> number` from `data.js`.
 - `Property`: `{ id, slug, name, address, status, rating, basePrice, roomTypes }`.
 - `RoomType`: `{ id, name, capacity, multiplier }`; ids `STD`, `DLX`, `FAM`, `STE`.
 
@@ -393,7 +393,7 @@ test('room types and rates are fixed', () => {
     ROOM_TYPES.map((r) => [r.id, r.capacity, r.multiplier]),
     [['STD', 2, 1], ['DLX', 2, 1.35], ['FAM', 4, 1.8], ['STE', 3, 2.4]],
   );
-  assert.equal(TAX_RATE, 0.10);
+  assert.equal(TAX_RATE, 0.08);
   assert.equal(SERVICE_FEE_RATE, 0.05);
 });
 
@@ -517,9 +517,9 @@ test('quote prices a standard room with tax and fee', () => {
   assert.equal(online.rooms.length, 1);
   assert.equal(online.rooms[0].roomTypeId, 'STD');
   assert.equal(online.subtotal, 6_000_000);
-  assert.equal(online.tax, 600_000);
+  assert.equal(online.tax, 480_000);
   assert.equal(online.fee, 300_000);
-  assert.equal(online.total, 6_900_000);
+  assert.equal(online.total, 6_780_000);
   assert.match(online.fingerprint, /^[0-9a-f]{8}$/);
 });
 
@@ -527,9 +527,9 @@ test('at-property adds 2% before tax and fee', () => {
   const property = { ...buildDataset()[0], basePrice: 2_000_000 };
   const at = quote(property, { ...stay, paymentTiming: 'PAY_AT_PROPERTY' }, { inventory: () => 4 });
   assert.equal(at.subtotal, 6_120_000);
-  assert.equal(at.tax, 612_000);
+  assert.equal(at.tax, 489_600);
   assert.equal(at.fee, 306_000);
-  assert.equal(at.total, 7_038_000);
+  assert.equal(at.total, 6_915_600);
 });
 
 test('no allocation for a party larger than every room or zero inventory', () => {
@@ -600,7 +600,7 @@ Rules to implement exactly:
   - Return `null` unless `property.status === 'ACTIVE'`.
   - `timings = criteria.paymentTiming === 'ANY' ? ['PAY_AT_PROPERTY', 'PAY_ONLINE'] : [criteria.paymentTiming]`.
   - For each timing, run `bestForTiming`; compare results by `total` asc, then timing rank (`PAY_AT_PROPERTY` 0, `PAY_ONLINE` 1), then tuple of sorted room type ids.
-  - `bestForTiming`: recursive search over parties. Candidates per party are room types with `capacity >= party.guests` and `minAvailability >= 1`; sort by `basePrice * multiplier` asc, then id. Track `used` counts; require `used[id] + 1 <= minAvailability[id]`. Prune when `subtotal > bestSubtotal` (tax/fee are proportional). At leaf compute `subtotal`, `tax = Math.round(subtotal * 0.10)`, `fee = Math.round(subtotal * 0.05)`, `total = subtotal + tax + fee`; compare total, then tuple.
+  - `bestForTiming`: recursive search over parties. Candidates per party are room types with `capacity >= party.guests` and `minAvailability >= 1`; sort by `basePrice * multiplier` asc, then id. Track `used` counts; require `used[id] + 1 <= minAvailability[id]`. Prune when `subtotal > bestSubtotal` (tax/fee are proportional). At leaf compute `subtotal`, `tax = Math.round(subtotal * 0.08)`, `fee = Math.round(subtotal * 0.05)`, `total = subtotal + tax + fee`; compare total, then tuple.
   - `minAvailability[roomTypeId]` = minimum `inventory(property.id, roomTypeId, date)` over every night from check-in to check-out - 1. If 0, exclude.
   - `nightly = Math.round(basePrice * multiplier * (timing === 'PAY_AT_PROPERTY' ? 1.02 : 1))`; `roomSubtotal = nightly * nights`.
   - Return allocation with `fingerprint` from `fingerprint.js`.
@@ -700,7 +700,7 @@ Behaviour:
   - Max 3 from `searchProperties`.
 - Panel:
   - Table columns `Loại phòng`, `Số khách`, `Số đêm`, `Giá/đêm`, `Tạm tính`.
-  - Rows `Tạm tính`, `Thuế (10%)`, `Phí dịch vụ (5%)`, `Tổng`.
+  - Rows `Tạm tính`, `Thuế (8%)`, `Phí dịch vụ (5%)`, `Tổng`.
   - `Mã lựa chọn: <fingerprint>`; tie-break note; disabled button `Đặt phòng` + `Bản mô phỏng — chưa có đặt phòng`.
   - Open: unhide, focus close button, store `open = { propertyId, fingerprint, allocation, criteria }`.
   - Close: hide, return focus to the result button.

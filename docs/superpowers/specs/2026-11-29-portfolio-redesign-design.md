@@ -430,7 +430,7 @@ Mỗi chương: số, tiêu đề, 2–3 câu, một visual, một dòng `Điề
   - Mỗi cơ sở 4 loại phòng: Standard (2 khách), Deluxe (2), Family (4), Suite (3) → 120 loại phòng trong toàn bộ dataset mẫu.
   - Giá gốc theo cơ sở (1.2–4.5 triệu VND/đêm), nhân hệ số loại phòng (1.0 / 1.35 / 1.8 / 2.4).
   - Tồn phòng 2–6 phòng/loại/đêm, sinh deterministically từ ID cơ sở + ngày; một số đêm = 0 để demo trạng thái hết phòng.
-  - Thuế 10% + phí dịch vụ 5%; hiển thị tổng đã gồm thuế và phí.
+  - Thuế 8% + phí dịch vụ 5% (khớp seed `003_properties.sql`); hiển thị tổng đã gồm thuế và phí.
   - Nhãn rõ: `Dữ liệu mẫu, không phải giá thật.`
 - Input:
   - Check-in/check-out: date, mặc định hôm nay +7 / +10; max 30 đêm.
