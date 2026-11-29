@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="vi" data-type="software">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SystemRoomBookingManagement — Case study module tìm kiếm | Nguyễn Trường Sơn</title>
+<meta name="description" content="Case study module tìm kiếm cho hệ thống đặt phòng TP.HCM: chuẩn hoá query, phân bổ phòng, fingerprint, 27 bài test và 805 assertion.">
+<meta name="site-kind" content="software">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__revealReady)document.documentElement.classList.add('rv-safe')},2500)</script>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/portfolio/tokens.css">
+<link rel="stylesheet" href="../../assets/portfolio/base.css">
+<link rel="stylesheet" href="../../assets/portfolio/detail.css">
+<link rel="stylesheet" href="../../assets/portfolio/demo/demo.css">
+<link rel="stylesheet" href="../../assets/ui/code/fragment.css">
+<link rel="modulepreload" href="../../assets/moments/moments.js">
+<link rel="modulepreload" href="../../assets/moments/lib.js">
+<link rel="modulepreload" href="../../assets/moments/pinned-chapters/moment.js">
+<link rel="modulepreload" href="../../assets/moments/picture-develops/moment.js">
+<link rel="modulepreload" href="../../assets/portfolio/demo/demo.js">
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua điều hướng</a>
+
+<header class="nav nav--detail">
+  <div class="wrap nav__inner">
+    <a class="brand" href="../../index.html"><span class="brand__mark">S.</span><span>Trường Sơn</span></a>
+    <nav class="nav__links" aria-label="Chính">
+      <a href="../../index.html">← Trang chủ</a>
+      <a href="../../cv.pdf">Tải CV</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="d-hero" aria-labelledby="d-hero-h">
+    <div class="wrap d-hero__grid">
+      <div class="d-hero__copy">
+        <p class="mono d-label rv-rise">Case study · Đồ án nhóm · 2026</p>
+        <h1 id="d-hero-h" data-rv="heading" aria-label="Tìm phòng. Giữ giá. Kiểm thử.">Tìm phòng.<br>Giữ giá.<br><em>Kiểm thử.</em></h1>
+        <p class="d-hero__sub rv-rise">Một module tìm kiếm cho hệ thống đặt phòng TP.HCM: chuẩn hoá query, phân bổ phòng, giữ giá khớp giữa trang kết quả và trang chi tiết.</p>
+        <p class="d-hero__meta rv-rise">Vai trò: module tìm kiếm · Nhóm 3 người · PHP 8.2 · MySQL · PHPUnit 11</p>
+        <div class="d-hero__actions rv-rise">
+          <a class="btn btn--primary" href="#demo">Chạy demo <span class="arrow">→</span></a>
+          <a class="btn btn--ghost" href="https://github.com/son0778713447-beep/SystemRoomBookingManagement" target="_blank" rel="noopener">Mã nguồn trên GitHub <span class="arrow">↗</span></a>
+        </div>
+        <p class="d-hero__note rv-rise">Demo và ảnh dùng dữ liệu mẫu, không phải dữ liệu khách thật.</p>
+      </div>
+      <aside class="d-hero__proof rv-rise" aria-label="Số liệu phần việc">
+        <div class="d-proof"><span class="d-proof__num">11</span><span class="d-proof__label">tệp</span></div>
+        <div class="d-proof"><span class="d-proof__num">1.856</span><span class="d-proof__label">dòng</span></div>
+        <div class="d-proof"><span class="d-proof__num">7</span><span class="d-proof__label">tệp test</span></div>
+        <div class="d-proof"><span class="d-proof__num">805</span><span class="d-proof__label">assertion</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="d-section demo" id="demo" aria-labelledby="demo-h" data-demo>
+    <div class="wrap">
+      <div class="demo__head">
+        <div>
+          <span class="mono d-label rv-rise">02 / Demo</span>
+          <h2 id="demo-h" data-rv="heading">Thử tìm phòng</h2>
+        </div>
+        <p class="demo__note rv-rise">Mô phỏng client-side từ logic của đồ án. 30 cơ sở, 120 loại phòng, dữ liệu mẫu.</p>
+      </div>
+
+      <div class="demo__grid rv-rise">
+        <form class="demo__form" data-demo-form novalidate>
+          <div class="field field--full">
+            <span class="field__label">Điểm đến</span>
+            <p class="field__static">TP.HCM <span>cố định trong bản mô phỏng</span></p>
+          </div>
+
+          <label class="field">
+            <span class="field__label">Nhận phòng</span>
+            <input type="date" name="checkIn" id="checkIn" required>
+          </label>
+          <label class="field">
+            <span class="field__label">Trả phòng</span>
+            <input type="date" name="checkOut" id="checkOut" required>
+          </label>
+
+          <div class="field">
+            <span class="field__label" id="adults-label">Người lớn</span>
+            <div class="stepper" role="group" aria-labelledby="adults-label">
+              <button type="button" data-step data-target="adults" data-dir="-1" aria-label="Giảm người lớn">−</button>
+              <input type="number" name="adults" id="adults" min="1" max="10" step="1" value="2" inputmode="numeric" aria-label="Người lớn">
+              <button type="button" data-step data-target="adults" data-dir="1" aria-label="Tăng người lớn">+</button>
+            </div>
+          </div>
+          <div class="field">
+            <span class="field__label" id="children-label">Trẻ em</span>
+            <div class="stepper" role="group" aria-labelledby="children-label">
+              <button type="button" data-step data-target="children" data-dir="-1" aria-label="Giảm trẻ em">−</button>
+              <input type="number" name="children" id="children" min="0" max="10" step="1" value="0" inputmode="numeric" aria-label="Trẻ em">
+              <button type="button" data-step data-target="children" data-dir="1" aria-label="Tăng trẻ em">+</button>
+            </div>
+          </div>
+          <div class="field field--full">
+            <span class="field__label" id="rooms-label">Phòng</span>
+            <div class="stepper stepper--short" role="group" aria-labelledby="rooms-label">
+              <button type="button" data-step data-target="rooms" data-dir="-1" aria-label="Giảm số phòng">−</button>
+              <input type="number" name="rooms" id="rooms" min="1" max="5" step="1" value="1" inputmode="numeric" aria-label="Số phòng">
+              <button type="button" data-step data-target="rooms" data-dir="1" aria-label="Tăng số phòng">+</button>
+            </div>
+          </div>
+
+          <fieldset class="field field--full payment">
+            <legend class="field__label">Thanh toán</legend>
+            <div class="payment__options">
+              <label><input type="radio" name="paymentTiming" value="ANY" checked><span>Cả hai</span></label>
+              <label><input type="radio" name="paymentTiming" value="PAY_ONLINE"><span>Thanh toán online</span></label>
+              <label><input type="radio" name="paymentTiming" value="PAY_AT_PROPERTY"><span>Tại khách sạn</span></label>
+            </div>
+          </fieldset>
+
+          <button class="btn btn--primary demo__submit" type="submit">Tìm phòng <span class="arrow">→</span></button>
+          <p class="demo__disclaimer">Dữ liệu mẫu, không phải giá thật.</p>
+        </form>
+
+        <div class="demo__out">
+          <p class="demo__summary" data-demo-summary aria-live="polite">Chọn ngày và số khách, rồi bấm Tìm phòng.</p>
+          <p class="demo__error" id="demo-error" data-demo-error role="alert" hidden></p>
+          <ul class="demo__results" data-demo-results></ul>
+
+          <section class="demo__panel" id="allocation-panel" data-demo-panel hidden aria-labelledby="panel-h">
+            <div class="panel__head">
+              <div>
+                <p class="mono">Phân bổ phòng</p>
+                <h3 id="panel-h" data-panel-name>—</h3>
+              </div>
+              <button class="panel__close" type="button" data-panel-close aria-label="Đóng phân bổ">×</button>
+            </div>
+            <div class="panel__scroll">
+              <table class="panel__table">
+                <thead>
+                  <tr><th scope="col">Loại phòng</th><th scope="col">Số khách</th><th scope="col">Số đêm</th><th scope="col">Giá/đêm</th><th scope="col">Tạm tính</th></tr>
+                </thead>
+                <tbody data-panel-rows></tbody>
+              </table>
+            </div>
+            <dl class="panel__totals">
+              <div><dt>Tạm tính</dt><dd data-panel-subtotal>—</dd></div>
+              <div><dt>Thuế (8%)</dt><dd data-panel-tax>—</dd></div>
+              <div><dt>Phí dịch vụ (5%)</dt><dd data-panel-fee>—</dd></div>
+              <div class="is-total"><dt>Tổng</dt><dd data-panel-total>—</dd></div>
+            </dl>
+            <p class="panel__fingerprint mono">Mã lựa chọn: <strong data-panel-fp>—</strong></p>
+            <p class="panel__note">Hoà giá: ưu tiên thanh toán tại khách sạn, rồi so mã loại phòng.</p>
+            <p class="panel__warn" data-panel-warn role="status" hidden>Lựa chọn đã thay đổi: tồn hoặc giá không còn khớp.</p>
+            <div class="panel__actions">
+              <button class="btn btn--primary" type="button" disabled>Đặt phòng</button>
+              <span class="panel__disabled">Bản mô phỏng — chưa có đặt phòng</span>
+              <button class="btn btn--ghost" type="button" data-panel-update hidden>Cập nhật</button>
+            </div>
+          </section>
+
+          <noscript>
+            <div class="demo__noscript">
+              <img src="../../project/search-800.png" width="800" height="444" alt="Trang kết quả tìm kiếm của đồ án với bộ lọc và danh sách cơ sở lưu trú.">
+              <p>Demo cần JavaScript. Đây là ảnh trang kết quả thật của đồ án; mã nguồn ở <a href="https://github.com/son0778713447-beep/SystemRoomBookingManagement">GitHub</a>.</p>
+            </div>
+          </noscript>
+        </div>
+      </div>
+
+      <p class="demo__foot rv-rise">Demo không gọi API, không lưu dữ liệu, không đặt phòng thật. Mã nguồn của đồ án ở GitHub.</p>
+    </div>
+  </section>
+
+  <section class="d-section d-section--surface" id="boi-canh" aria-labelledby="boi-canh-h">
+    <div class="wrap"><h2 id="boi-canh-h">Bài toán</h2></div>
+  </section>
+
+  <section class="d-section" id="phan-toi-viet" aria-labelledby="phan-toi-viet-h">
+    <div class="wrap"><h2 id="phan-toi-viet-h">Phần tôi viết</h2></div>
+  </section>
+
+  <section class="d-section d-section--surface" id="quyet-dinh" aria-labelledby="quyet-dinh-h">
+    <div class="wrap"><h2 id="quyet-dinh-h">Bốn quyết định</h2></div>
+  </section>
+
+  <section class="d-section" id="kiem-thu" aria-labelledby="kiem-thu-h">
+    <div class="wrap"><h2 id="kiem-thu-h">Kiểm thử</h2></div>
+  </section>
+
+  <section class="d-section d-section--surface" id="gioi-han" aria-labelledby="gioi-han-h">
+    <div class="wrap"><h2 id="gioi-han-h">Giới hạn</h2></div>
+  </section>
+</main>
+
+<footer class="d-footer">
+  <div class="wrap">
+    <a href="../../index.html">← Về trang chủ</a>
+    <a href="mailto:son.nt.65cntt@ntu.edu.vn">son.nt.65cntt@ntu.edu.vn</a>
+    <a href="https://github.com/son0778713447-beep/SystemRoomBookingManagement" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</footer>
+
+<script type="module" src="../../assets/portfolio/detail.js"></script>
+</body>
+</html>

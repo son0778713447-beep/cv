@@ -1,0 +1,150 @@
+/* detail.css - the case-study page: its own nav, hero, section rhythm and footer. The demo's styles
+   live in demo/demo.css; the shared palette, type and reveal live in tokens/base. */
+
+/* ---------- nav ---------- */
+.nav--detail { position: sticky; top: 0; z-index: 50; background: var(--paper); }
+.nav--detail .nav__inner {
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid var(--line);
+}
+.nav--detail .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -.01em;
+}
+.nav--detail .brand__mark {
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--paper);
+  font-family: var(--font-display);
+  font-size: 18px;
+  line-height: 1;
+}
+.nav--detail .nav__links { display: flex; align-items: center; gap: 26px; }
+.nav--detail .nav__links a {
+  text-decoration: none;
+  font-size: 12.5px;
+  color: var(--muted);
+  transition: color .2s ease;
+}
+.nav--detail .nav__links a:hover { color: var(--ink); }
+
+/* ---------- hero ---------- */
+.d-hero { padding: clamp(40px, 6vw, 88px) 0 clamp(40px, 6vw, 72px); }
+.d-hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(240px, .62fr);
+  gap: clamp(32px, 6vw, 88px);
+  align-items: end;
+}
+.d-label { color: var(--accent-text); }
+.d-hero h1 {
+  margin: 18px 0 0;
+  font-family: var(--font-display);
+  font-size: clamp(52px, 7.6vw, 108px);
+  font-weight: 400;
+  line-height: .92;
+  letter-spacing: -.045em;
+}
+.d-hero h1 em { color: var(--accent-text); font-style: italic; }
+.d-hero__sub { margin: 28px 0 0; max-width: 48ch; color: var(--muted); font-size: 16.5px; line-height: 1.6; }
+.d-hero__meta {
+  margin: 20px 0 0;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.d-hero__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.d-hero__note { margin: 18px 0 0; font-family: var(--font-mono); font-size: 8.5px; letter-spacing: .04em; color: var(--muted); }
+.d-hero__proof { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--ink); }
+.d-proof { padding-top: 18px; border-bottom: 1px solid var(--line); }
+.d-proof:nth-child(odd) { padding-right: 18px; }
+.d-proof__num {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(30px, 3vw, 42px);
+  line-height: 1;
+  letter-spacing: -.03em;
+  font-variant-numeric: tabular-nums;
+}
+.d-proof__label {
+  display: block;
+  margin-top: 8px;
+  padding-bottom: 16px;
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* ---------- sections ---------- */
+.d-section { padding: clamp(56px, 7vw, 104px) 0; }
+.d-section--surface { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.d-section h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(34px, 4.2vw, 58px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -.04em;
+}
+.d-section h2 em { color: var(--accent-text); font-style: italic; }
+
+/* ---------- demo head ---------- */
+.demo__head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  align-items: end;
+  margin-bottom: 36px;
+}
+.demo__note { margin: 0; max-width: 42ch; justify-self: end; color: var(--muted); font-size: 13.5px; line-height: 1.6; }
+
+/* ---------- footer ---------- */
+.d-footer { border-top: 1px solid var(--line); padding: 26px 0 40px; }
+.d-footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 24px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.d-footer a { text-decoration: none; border-bottom: 1px solid color-mix(in srgb, var(--ink-muted) 45%, transparent); }
+.d-footer a:hover { border-color: var(--accent); }
+
+@media (max-width: 1023px) {
+  .d-hero__grid { grid-template-columns: 1fr; gap: 40px; }
+  .d-hero__proof { max-width: 520px; }
+  .demo__head { grid-template-columns: 1fr; gap: 16px; }
+  .demo__note { justify-self: start; }
+}
+@media (max-width: 639px) {
+  .nav--detail .nav__inner { height: 66px; }
+  .nav--detail .brand { font-size: 13px; }
+  .nav--detail .brand__mark { width: 30px; height: 30px; font-size: 17px; }
+  .nav--detail .nav__links { gap: 14px; }
+  .nav--detail .nav__links a { font-size: 11px; }
+  .d-hero { padding-top: 34px; }
+  .d-hero h1 { font-size: clamp(46px, 13.5vw, 64px); }
+  .d-hero__actions .btn { width: 100%; }
+  .d-section { padding: 52px 0; }
+}
