@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Không tìm thấy trang — Nguyễn Trường Sơn</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F5F0E6">
+<link rel="icon" href="/cv/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #f5f0e6;
+    --surface: #eae3d4;
+    --ink: #1e1b16;
+    --muted: #6b6458;
+    --accent: #f25c2a;
+    --accent-text: #b83a12;
+    --line: #d8d0c0;
+    --wrap: 1240px;
+    --pad: clamp(20px, 5vw, 64px);
+    --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+    --font-text: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); color: var(--ink); }
+  body { margin: 0; font-family: var(--font-text); font-size: 16px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  .wrap { width: min(var(--wrap), calc(100% - var(--pad) * 2)); margin-inline: auto; }
+  .skip {
+    position: absolute; left: 16px; top: -60px; z-index: 20;
+    padding: 10px 16px; border-radius: 999px; background: var(--ink); color: var(--paper);
+    font-size: 13px; text-decoration: none;
+  }
+  .skip:focus { top: 16px; }
+  .nav { border-bottom: 1px solid var(--line); }
+  .nav__inner { display: flex; align-items: center; justify-content: space-between; height: 76px; }
+  .brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-weight: 600; font-size: 14px; letter-spacing: -.01em; }
+  .brand__mark {
+    display: flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 10px;
+    background: var(--ink); color: var(--paper); font-family: var(--font-display); font-size: 21px; font-style: italic;
+  }
+  .brand__mark span { color: var(--accent); }
+  .nav__back { font-family: var(--font-mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
+  .nav__back:hover { color: var(--accent-text); }
+  .e404 { min-height: calc(100svh - 77px); display: grid; align-content: center; padding: clamp(56px, 9vw, 120px) 0; }
+  .e404__code {
+    margin: 0 0 16px; font-family: var(--font-mono); font-size: 10px;
+    letter-spacing: .12em; text-transform: uppercase; color: var(--accent-text);
+  }
+  .e404 h1 {
+    margin: 0; max-width: 12ch; font-family: var(--font-display); font-weight: 400;
+    font-size: clamp(52px, 9vw, 118px); line-height: .95; letter-spacing: -.045em;
+  }
+  .e404 h1 em { color: var(--accent-text); font-style: italic; }
+  .e404__text { margin: 24px 0 0; max-width: 48ch; color: var(--muted); font-size: clamp(16px, 1.6vw, 19px); }
+  .e404__links { display: flex; flex-wrap: wrap; gap: 14px 32px; margin: clamp(32px, 5vw, 48px) 0 0; padding: 0; list-style: none; }
+  .e404__links a {
+    display: inline-flex; align-items: baseline; gap: 8px; padding-bottom: 4px;
+    border-bottom: 1px solid var(--ink); text-decoration: none; font-weight: 600; font-size: 14px;
+  }
+  .e404__links a:hover { color: var(--accent-text); border-color: var(--accent-text); }
+  .e404__links span { color: var(--accent-text); font-family: var(--font-mono); font-size: 11px; }
+  .e404__note { margin: clamp(40px, 6vw, 72px) 0 0; font-family: var(--font-mono); font-size: 9px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  @media (max-width: 639px) {
+    .nav__inner { height: 66px; }
+    .brand { font-size: 13px; }
+    .brand__mark { width: 32px; height: 32px; border-radius: 8px; font-size: 18px; }
+    .nav__back { display: none; }
+    .e404 { min-height: calc(100svh - 67px); }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua điều hướng</a>
+
+<header class="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/cv/"><span class="brand__mark">S<span>.</span></span><span>Trường Sơn</span></a>
+    <a class="nav__back" href="/cv/">← Trang chủ</a>
+  </div>
+</header>
+
+<main id="main" tabindex="-1" class="e404">
+  <div class="wrap">
+    <p class="e404__code">404 · Không tìm thấy</p>
+    <h1>Lạc <em>đường.</em></h1>
+    <p class="e404__text">Trang này không tồn tại, hoặc đã được chuyển đi. Trang chủ và case study vẫn ở đây.</p>
+    <ul class="e404__links">
+      <li><a href="/cv/">Về trang chủ <span>←</span></a></li>
+      <li><a href="/cv/du-an/system-room-booking/">Xem case study <span>↗</span></a></li>
+      <li><a href="mailto:son.nt.65cntt@ntu.edu.vn">Gửi email <span>↗</span></a></li>
+    </ul>
+    <p class="e404__note">Nguyễn Trường Sơn · Backend Developer, .NET &amp; Web</p>
+  </div>
+</main>
+</body>
+</html>

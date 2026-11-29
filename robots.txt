@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://son0778713447-beep.github.io/cv/sitemap.xml
