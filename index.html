@@ -168,6 +168,17 @@ h1 .h1__what { display: block; margin-top: 10px; font-size: clamp(19px, 1.35vw, 
 .detail-shot { margin-top: clamp(26px, 3vw, 36px); }
 .detail-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--hair); border-radius: var(--r-md); box-shadow: 0 30px 60px -44px rgba(38,37,30,.5); }
 
+/* ---------- other projects ---------- */
+.repo-list { display: grid; }
+.repo-list > li { padding-block: 16px; border-top: 1px solid var(--hair); }
+.repo-list > li:first-child { border-top: 0; padding-top: 0; }
+.repo-list b { display: block; font-family: var(--font-display); font-size: 19px; font-weight: 400; line-height: 1.2; overflow-wrap: anywhere; }
+.repo-list p { margin-top: 6px; max-width: 54ch; color: var(--ink-body); font-size: var(--t-small); line-height: 1.5; }
+.repo-list .file { margin-top: 6px; }
+.repo-list__link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 2px; font-size: var(--t-small); }
+.repo-rest { margin-top: 14px; max-width: 46ch; color: var(--p-muted); font-size: var(--t-small); line-height: 1.55; }
+.repo-rest .link { font-size: var(--t-small); }
+
 /* ---------- education ---------- */
 .edu__school { font-family: var(--font-display); font-size: clamp(24px, 2vw, 30px); line-height: 1.1; letter-spacing: -0.02em; }
 .edu__row { display: grid; grid-template-columns: 7rem minmax(0, 1fr); gap: 2px 18px; padding-block: 12px; border-top: 1px solid var(--hair); font-size: var(--t-body); }
@@ -282,7 +293,7 @@ footer .link { color: var(--p-ink); }
      palette stone-blueprint (warm stone ground, blue accent)
      type source-serif / libre-franklin
      moments: word-highlight in #muc-tieu, on the second ink band
-     grounds: stone, surface, stone, ink, surface, stone, ink, surface -->
+     grounds: stone, surface, stone, ink, surface, stone, surface, ink, surface -->
 
 <header class="nav">
   <div class="wrap nav__bar">
@@ -458,6 +469,7 @@ footer .link { color: var(--p-ink); }
       <div class="p-cta">
         <a class="btn btn--primary" href="https://github.com/son0778713447-beep/SystemRoomBookingManagement">Xem mã nguồn trên GitHub</a>
         <a class="link" href="#du-an-chi-tiet">Phần tôi viết</a>
+        <a class="link" href="#du-an-khac">Dự án khác</a>
       </div>
     </div>
   </section>
@@ -515,7 +527,43 @@ footer .link { color: var(--p-ink); }
     </div>
   </section>
 
-  <section class="section" id="hoc-van" aria-labelledby="hoc-van-h" style="--h: 1; --hm: 2">
+  <section class="section" id="du-an-khac" aria-labelledby="du-an-khac-h" style="--h: 1; --hm: 2">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="du-an-khac-h">Dự án khác. <span class="muted">Ba kho trên GitHub, viết một mình, ngoài đồ án nhóm.</span></h2>
+      </div>
+      <div class="split">
+        <div class="split__a">
+          <p>Ba kho dưới đây không nằm trong đồ án tốt nghiệp. Tôi để nguyên vì chúng cho thấy chặng đường: Java căn bản, rồi Android, rồi PHP và cơ sở dữ liệu.</p>
+          <p class="repo-rest">Còn lại trên GitHub: <a class="link" href="https://github.com/son0778713447-beep/65133051-JavaProgramming">65133051-JavaProgramming</a> (Hello World và Lab01, bốn bài Java đầu tiên) và kho của chính trang này.</p>
+        </div>
+        <div class="split__b">
+          <ul class="repo-list">
+            <li>
+              <b>65133051-AppQuanLyChiTieu</b>
+              <p>Ứng dụng quản lý chi tiêu trên Android: đăng nhập bằng Firebase Auth, giao dịch lưu trên Firestore, báo cáo theo danh mục vẽ bằng MPAndroidChart, lịch đánh dấu ngày có giao dịch. Viết theo MVVM, ViewModel tách khỏi Activity và Fragment.</p>
+              <span class="file">Java · Android · Firebase Auth, Firestore · MPAndroidChart · 13 tệp · tháng 5–6/2026</span>
+              <a class="link repo-list__link" href="https://github.com/son0778713447-beep/65133051-AppQuanLyChiTieu">Mở kho</a>
+            </li>
+            <li>
+              <b>65133051-AndroidProgramming</b>
+              <p>Mười tám ứng dụng nhỏ trong học phần Lập trình Android: intent, fragment tĩnh và động, ListView, RecyclerView, xử lý sự kiện, một bản demo Firebase. Mỗi thư mục là một bài, mở ra chạy được riêng.</p>
+              <span class="file">Java · Android · 19 thư mục, 18 MainActivity · tháng 3–5/2026</span>
+              <a class="link repo-list__link" href="https://github.com/son0778713447-beep/65133051-AndroidProgramming">Mở kho</a>
+            </li>
+            <li>
+              <b>MaNguonMo_CNTT2</b>
+              <p>Bài tập PHP: bảy form xử lý dữ liệu gửi lên, một nhóm bài mảng có chọn ảnh theo dữ liệu, và bài đọc ghi tệp. Ba mươi bốn tệp, không dùng framework.</p>
+              <span class="file">PHP · HTML · 34 tệp · tháng 9–10/2026</span>
+              <a class="link repo-list__link" href="https://github.com/son0778713447-beep/MaNguonMo_CNTT2">Mở kho</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band--surface" id="hoc-van" aria-labelledby="hoc-van-h" style="--h: 1; --hm: 2">
     <div class="wrap">
       <div class="section-head">
         <h2 id="hoc-van-h">Học vấn. <span class="muted">Chương trình kỹ sư Công nghệ phần mềm, Đại học Nha Trang.</span></h2>
