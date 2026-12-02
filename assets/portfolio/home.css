@@ -333,6 +333,13 @@ h1 {
 .repo__meta { display: block; margin-top: 13px; font-family: var(--font-mono); font-size: 8.5px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
 .repo__link { display: inline-flex; margin-top: 14px; font-size: 11.5px; font-weight: 600; color: var(--ink); }
 .repo:hover .repo__link { color: var(--accent-text); }
+.section__more { margin-top: 26px; }
+.section__more a {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding-bottom: 3px; border-bottom: 1px solid var(--accent);
+  color: var(--ink); font-size: 12.5px; font-weight: 600; text-decoration: none;
+}
+.section__more a:hover { color: var(--accent-text); }
 
 /* ---------- experience ---------- */
 .exp-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px, 5vw, 80px); }
