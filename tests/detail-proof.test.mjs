@@ -15,6 +15,7 @@ test('proof sections carry tests, screenshots, limits and next links', () => {
   assert.match(html, /project\/detail\.png/);
   assert.match(html, /Chưa có người dùng thật/);
   assert.match(html, /Bản mô phỏng/);
-  assert.match(html, /href="\.\.\/\.\.\/#du-an"/);
+  assert.match(html, /href="\.\.\/\.\.\/du-an\/"/);
+  assert.match(html, /SmartAlarmReminder/);
   assert.match(html, /mailto:son\.nt\.65cntt@ntu\.edu\.vn/);
 });
