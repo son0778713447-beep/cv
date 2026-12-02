@@ -99,7 +99,21 @@ export function initTerminal(root = document) {
   return { destroy() { handle.destroy(); } };
 }
 
+function initDemo() {
+  const demo = document.querySelector('[data-demo]');
+  if (!demo || !('IntersectionObserver' in window)) {
+    mountDemo();
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    if (!entries.some((entry) => entry.isIntersecting)) return;
+    io.disconnect();
+    mountDemo();
+  }, { threshold: 0 });
+  io.observe(demo);
+}
+
 initReveal();
-mountDemo();
+initDemo();
 initDiagram();
 initTerminal();

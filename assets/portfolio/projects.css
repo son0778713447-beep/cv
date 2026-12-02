@@ -412,6 +412,7 @@
   gap: clamp(28px, 4vw, 56px);
   align-items: center;
 }
+.p-app .tags { color: var(--muted); }
 .p-app--reverse .p-app__visual { order: -1; }
 .p-app__visual {
   position: relative;
@@ -586,8 +587,12 @@
     align-items: end;
   }
   .p-print--browser { grid-column: 1 / -1; width: 100%; transform: rotate(-1deg); }
-  .p-print--phone { width: 100%; }
-  .p-print--phone-b { transform: rotate(2deg) translateY(6px); }
+  /*
+    On phones the contact sheet's decorative app prints sit in the first
+    viewport and compete with the LCP screenshot. The app chapters below still
+    show every screen, so drop the thumbnails here.
+  */
+  .p-print--phone { display: none; }
   .p-print figcaption { position: static; margin-top: 7px; white-space: normal; }
   .p-now__inner { grid-template-columns: 1fr auto; gap: 7px 16px; }
   .p-now__text { grid-column: 1 / -1; }
