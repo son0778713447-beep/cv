@@ -56,3 +56,8 @@ test('projects page carries the editorial layout and sticky index', () => {
   assert.match(js, /aria-current/);
   assert.match(js, /--p-progress/);
 });
+
+test('projects index returns to the first chapter above the first band', () => {
+  assert.match(js, /scrollY < start/);
+  assert.match(js, /activate\(sections\[0\]\.id\)/);
+});

@@ -26,6 +26,9 @@ function initIndex() {
     const last = sections[sections.length - 1].getBoundingClientRect();
     const start = first.top + scrollY - innerHeight * 0.32;
     const end = last.bottom + scrollY - innerHeight * 0.58;
+    // Above the first chapter's activation band the observer sees no section,
+    // so returning to the hero would otherwise leave the last chapter active.
+    if (scrollY < start) activate(sections[0].id);
     const p = end > start ? (scrollY - start) / (end - start) : 0;
     const atBottom = scrollY + innerHeight >= document.documentElement.scrollHeight - 4;
     if (atBottom) activate(sections[sections.length - 1].id);
