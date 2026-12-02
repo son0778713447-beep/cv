@@ -43,3 +43,16 @@ test('projects page lists the five projects with verified numbers and links', ()
   assert.match(html, /assets\/portfolio\/projects\.css/);
   assert.match(html, /assets\/portfolio\/projects\.js/);
 });
+
+const css = readFileSync(new URL('../assets/portfolio/projects.css', import.meta.url), 'utf8');
+const js = readFileSync(new URL('../assets/portfolio/projects.js', import.meta.url), 'utf8');
+
+test('projects page carries the editorial layout and sticky index', () => {
+  for (const selector of ['.p-contact', '.p-index', '.p-feature', '.p-app', '.p-drill']) {
+    assert.ok(css.includes(selector), selector);
+  }
+  assert.match(css, /@media \(prefers-reduced-motion: reduce\)/);
+  assert.match(js, /IntersectionObserver/);
+  assert.match(js, /aria-current/);
+  assert.match(js, /--p-progress/);
+});
