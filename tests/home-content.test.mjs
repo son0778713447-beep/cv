@@ -17,7 +17,7 @@ test('homepage carries the approved sections, numbers and links', () => {
   assert.match(html, /href="https:\/\/github\.com\/son0778713447-beep\/65133051-AndroidProgramming"/);
   assert.match(html, /href="https:\/\/github\.com\/son0778713447-beep\/MaNguonMo_CNTT2"/);
   assert.match(html, /Sweetsoft/);
-  assert.match(html, /Tuần 1\/7/);
+  assert.match(html, /Tuần 2\/7/);
   assert.match(html, /Đại học Nha Trang/);
   assert.match(html, /3\.05/);
   assert.match(html, /son\.nt\.65cntt@ntu\.edu\.vn/);

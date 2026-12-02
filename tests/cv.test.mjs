@@ -14,7 +14,7 @@ test('CV print page is A4 and carries the approved facts', () => {
   assert.match(html, /Đại học Nha Trang/);
   assert.match(html, /3\.05 \/ 4\.0/);
   assert.match(html, /Sweetsoft/);
-  assert.match(html, /Tuần 1\/7/);
+  assert.match(html, /Tuần 2\/7/);
   assert.match(html, /SystemRoomBookingManagement/);
   assert.match(html, /22 bảng/);
   assert.match(html, /11 tệp/);
