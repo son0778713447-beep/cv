@@ -21,6 +21,10 @@ test('CV print page is A4 and carries the approved facts', () => {
   assert.match(html, /1\.856/);
   assert.match(html, /805/);
   assert.match(html, /AppQuanLyChiTieu/);
-  assert.match(html, /AndroidProgramming/);
+  assert.match(html, /SmartAlarmReminder/);
+  assert.match(html, /117/);
+  assert.match(html, /57/);
+  assert.match(html, /Kotlin/);
+  assert.doesNotMatch(html, /AndroidProgramming/);
   assert.match(html, /MaNguonMo_CNTT2/);
 });
