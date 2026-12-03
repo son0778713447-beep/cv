@@ -9,8 +9,10 @@ const robots = readFileSync(new URL('../robots.txt', import.meta.url), 'utf8');
 const notFound = readFileSync(new URL('../404.html', import.meta.url), 'utf8');
 
 test('home has the approved SEO and Person JSON-LD', () => {
-  assert.match(home, /<title>Nguyễn Trường Sơn — Backend Developer, \.NET & Web<\/title>/);
+  assert.match(home, /<title>Nguyễn Trường Sơn — Backend Developer Intern, \.NET & Web<\/title>/);
   assert.match(home, /rel="canonical" href="https:\/\/son0778713447-beep\.github\.io\/cv\/"/);
+  assert.match(home, /name="description" content="[^"]*Software Developer Intern[^"]*"/);
+  assert.match(home, /property="og:title" content="Nguyễn Trường Sơn — Backend Developer Intern, \.NET & Web"/);
   assert.match(home, /property="og:image" content="https:\/\/son0778713447-beep\.github\.io\/cv\/share\.png"/);
   assert.match(home, /"@type": "Person"/);
   assert.match(home, /"name": "Nguyễn Trường Sơn"/);
@@ -28,7 +30,7 @@ test('homepage work index has ItemList, sitemap and 404 link', () => {
   assert.match(home, /"numberOfItems": 5/);
   assert.match(sitemap, /<loc>https:\/\/son0778713447-beep\.github\.io\/cv\/<\/loc>/);
   assert.doesNotMatch(sitemap, /<loc>https:\/\/son0778713447-beep\.github\.io\/cv\/du-an\/<\/loc>/);
-  assert.match(sitemap, /<lastmod>2026-12-02<\/lastmod>/);
+  assert.match(sitemap, /<lastmod>2026-12-03<\/lastmod>/);
   assert.match(notFound, /href="\/cv\/#du-an"/);
   assert.ok(existsSync(new URL('../share.png', import.meta.url)));
 });

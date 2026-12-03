@@ -22,9 +22,12 @@ export default function (root, opts, lib) {
   const dur = opts.duration || 1400, stagger = opts.stagger ?? 90;
   const built = nums.map(el => {
     const text = el.textContent.trim();
-    el.setAttribute('aria-label', text);
     el.classList.add('mo-cr');
+    const sr = document.createElement('span');
+    sr.className = 'sr-only';
+    sr.textContent = text;
     const frag = document.createDocumentFragment();
+    frag.append(sr);
     const cols = [];
     for (const ch of text) {
       if (/\d/.test(ch)) {

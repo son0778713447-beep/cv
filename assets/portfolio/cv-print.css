@@ -263,6 +263,13 @@ h1 {
 
 .cv-legend span { color: var(--accent); }
 .cv-legend span + span { margin-left: 2mm; color: #8d8578; }
+.cv-legend__note {
+  margin: 1.2mm 0 0;
+  font-family: var(--font-mono);
+  font-size: 6.6pt;
+  line-height: 1.45;
+  color: var(--muted);
+}
 
 /* ---------- other projects ---------- */
 .cv-repos {
@@ -339,6 +346,48 @@ h1 {
   letter-spacing: .04em;
   white-space: nowrap;
   color: var(--muted);
+}
+
+@media screen and (max-width: 760px) {
+  body { font-size: 10pt; }
+  .cv {
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 22px 18px 32px;
+  }
+  .cv-head {
+    grid-template-columns: 1fr;
+    gap: 4mm;
+    align-items: start;
+  }
+  .cv-contact {
+    justify-items: start;
+    text-align: left;
+    font-size: 8.5pt;
+  }
+  .cv-body {
+    grid-template-columns: 1fr;
+    gap: 7mm;
+    margin-top: 4mm;
+    padding-bottom: 0;
+  }
+  .cv-facts { font-size: 8pt; }
+  .cv-mono, .cv-tech, .cv-skill h3 { font-size: 8pt; }
+  .cv-legend { font-size: 8pt; }
+  .cv-legend__note { font-size: 8pt; }
+  .cv-tags li { font-size: 8.5pt; }
+  .cv-links li { grid-template-columns: 1fr; gap: .5mm; }
+  .cv-links span { font-size: 8pt; }
+  .cv-links a { font-size: 9pt; }
+  .cv-foot { flex-direction: column; gap: 2mm; margin-top: 6mm; }
+  .cv-foot p { max-width: none; }
+  .cv-foot span { font-size: 8pt; }
+}
+
+@media screen and (max-width: 420px) {
+  h1 { font-size: 22pt; }
+  .cv-item__top { flex-wrap: wrap; gap: 0; }
 }
 
 @media print {

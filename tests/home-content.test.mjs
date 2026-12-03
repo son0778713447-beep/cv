@@ -30,6 +30,22 @@ test('homepage carries the approved sections, numbers and links', () => {
   assert.match(html, /3\.05/);
   assert.match(html, /son\.nt\.65cntt@ntu\.edu\.vn/);
   assert.match(html, /href="cv\.pdf"/);
+  assert.match(html, /Backend Developer Intern/);
+  assert.match(html, /CASE STUDY/);
+  assert.doesNotMatch(html, /LIVE DEMO/);
+  assert.doesNotMatch(html, /systemroombooking\.local/);
+  for (const label of ['01 / Dự án', '02 / Kinh nghiệm', '03 / Kỹ năng', '04 / Liên hệ']) {
+    assert.ok(html.includes(label), label);
+  }
+  assert.match(html, /class="exploring"/);
+  assert.match(html, /Đang tìm hiểu/);
+  assert.match(html, /skills__context/);
+  assert.match(html, /Hai nền tảng/);
+  assert.match(html, /bài test đã viết/);
+  assert.match(html, /34 tệp \(18 PHP \+ HTML\/ảnh\)/);
+  assert.match(html, /Software Developer Intern \/ Backend Developer Intern \/ \.NET Developer Intern/);
+  assert.match(html, /href="https:\/\/github\.com\/son0778713447-beep"/);
+  assert.doesNotMatch(html, /Tôi trả lời trong ngày/);
   assert.doesNotMatch(html, /id="gioi-thieu"/);
   assert.doesNotMatch(html, /id="du-an-chi-tiet"/);
 });

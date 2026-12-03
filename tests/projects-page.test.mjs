@@ -32,10 +32,13 @@ test('homepage work index lists five projects with verified numbers and both APK
     assert.ok(html.includes(n), n);
   }
   assert.match(html, /<strong>5<\/strong><span>dự án<\/span>/);
-  assert.match(html, /<strong>201<\/strong><span>bài test<\/span>/);
+  assert.match(html, /<strong>201<\/strong><span>bài test đã viết<\/span>/);
   assert.match(html, /<strong>2<\/strong><span>APK đã ký<\/span>/);
   assert.equal(27 + 117 + 57, 201);
   assert.equal(97 + 20, 117);
+  assert.match(html, /CASE STUDY/);
+  assert.doesNotMatch(html, /LIVE DEMO/);
+  assert.doesNotMatch(html, /systemroombooking\.local/);
   assert.match(html, /tuần 2\/7/i);
   assert.doesNotMatch(html, /href="du-an\/"/);
   assert.doesNotMatch(html, /Xem tất cả dự án/);
