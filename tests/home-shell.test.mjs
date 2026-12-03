@@ -10,6 +10,8 @@ test('homepage shell uses the new design system', () => {
   assert.match(html, /assets\/portfolio\/base\.css/);
   assert.match(html, /assets\/portfolio\/home\.css/);
   assert.match(html, /assets\/portfolio\/home\.js/);
+  assert.match(html, /assets\/portfolio\/projects\.css/);
+  assert.match(html, /assets\/portfolio\/projects\.js/);
   assert.doesNotMatch(html, /assets\/system\.css/);
   assert.doesNotMatch(html, /assets\/layout\/layout\.css/);
   assert.match(html, /class="skip"/);

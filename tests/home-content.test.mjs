@@ -14,15 +14,16 @@ test('homepage carries the approved sections, numbers and links', () => {
   }
   assert.match(html, /href="du-an\/system-room-booking\/"/);
   assert.match(html, /href="https:\/\/github\.com\/son0778713447-beep\/65133051-AppQuanLyChiTieu"/);
-  assert.match(html, /href="du-an\/"/);
   assert.match(html, /SmartAlarmReminder/);
   assert.match(html, /117/);
   assert.match(html, /57/);
   assert.match(html, /Kotlin/);
   assert.match(html, /GitHub Actions/);
-  assert.match(html, /Xem tất cả dự án/);
-  assert.doesNotMatch(html, /65133051-AndroidProgramming/);
+  assert.doesNotMatch(html, /Xem tất cả dự án/);
+  assert.match(html, /href="https:\/\/github\.com\/son0778713447-beep\/65133051-AndroidProgramming"/);
   assert.match(html, /href="https:\/\/github\.com\/son0778713447-beep\/MaNguonMo_CNTT2"/);
+  assert.match(html, /SmartAlarmReminder-1\.0\.0\.apk/);
+  assert.match(html, /QuanLyChiTieu-v1\.0\.0\.apk/);
   assert.match(html, /Sweetsoft/);
   assert.match(html, /Tuần 2\/7/);
   assert.match(html, /Đại học Nha Trang/);

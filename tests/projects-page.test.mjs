@@ -2,19 +2,19 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 
-const html = readFileSync(new URL('../du-an/index.html', import.meta.url), 'utf8');
+const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+const detail = readFileSync(new URL('../du-an/system-room-booking/index.html', import.meta.url), 'utf8');
+const redirect = readFileSync(new URL('../du-an/index.html', import.meta.url), 'utf8');
 
-test('projects page lists the five projects with verified numbers and links', () => {
+test('homepage work index lists five projects with verified numbers and both APKs', () => {
   assert.match(html, /<html lang="vi">/);
-  assert.match(html, /<title>Dự án — Nguyễn Trường Sơn \| Web, Android & Backend<\/title>/);
-  assert.match(html, /rel="canonical" href="https:\/\/son0778713447-beep\.github\.io\/cv\/du-an\/"/);
   assert.equal((html.match(/<h1\b/g) || []).length, 1);
 
   for (const id of ['p-01', 'p-02', 'p-03', 'p-04']) {
     assert.match(html, new RegExp(`id="${id}"`));
   }
   for (const href of [
-    'system-room-booking/',
+    'du-an/system-room-booking/',
     'https://github.com/son0778713447-beep/SmartAlarmReminder',
     'https://github.com/son0778713447-beep/65133051-AppQuanLyChiTieu',
     'https://github.com/son0778713447-beep/65133051-AndroidProgramming',
@@ -22,22 +22,28 @@ test('projects page lists the five projects with verified numbers and links', ()
   ]) {
     assert.ok(html.includes(`href="${href}"`), href);
   }
+  for (const apk of [
+    'https://github.com/son0778713447-beep/SmartAlarmReminder/releases/download/v1.0.0/SmartAlarmReminder-1.0.0.apk',
+    'https://github.com/son0778713447-beep/65133051-AppQuanLyChiTieu/releases/download/v1.0.0/QuanLyChiTieu-v1.0.0.apk',
+  ]) {
+    assert.ok(html.includes(`href="${apk}"`), apk);
+  }
   for (const n of ['22 bảng', '11 tệp', '1.856', '27 test', '805 assertion', '117', '97 unit + 20 Room', '57', '12,9 MB']) {
     assert.ok(html.includes(n), n);
   }
-  assert.match(html, /data-count>5</);
-  assert.match(html, /data-count>201</);
-  assert.match(html, /data-count>2</);
-  assert.match(html, /APK đã ký/);
-  assert.match(html, /tuần 2\/7/i);
+  assert.match(html, /<strong>5<\/strong><span>dự án<\/span>/);
+  assert.match(html, /<strong>201<\/strong><span>bài test<\/span>/);
+  assert.match(html, /<strong>2<\/strong><span>APK đã ký<\/span>/);
   assert.equal(27 + 117 + 57, 201);
   assert.equal(97 + 20, 117);
-  assert.doesNotMatch(html, /href="[^"]*sweetsoft/i);
+  assert.match(html, /tuần 2\/7/i);
+  assert.doesNotMatch(html, /href="du-an\/"/);
+  assert.doesNotMatch(html, /Xem tất cả dự án/);
 
+  assert.match(html, /data-moment="cursor-spotlight"/);
   assert.match(html, /data-moment="counter-rolls"/);
   assert.match(html, /data-moment="picture-develops"/);
-  assert.equal((html.match(/data-moment="/g) || []).length, 2);
-  assert.match(html, /"@type": "CollectionPage"/);
+  assert.equal((html.match(/data-moment="/g) || []).length, 3);
   assert.match(html, /"@type": "ItemList"/);
   assert.match(html, /"numberOfItems": 5/);
   assert.match(html, /assets\/portfolio\/projects\.css/);
@@ -47,8 +53,8 @@ test('projects page lists the five projects with verified numbers and links', ()
 const css = readFileSync(new URL('../assets/portfolio/projects.css', import.meta.url), 'utf8');
 const js = readFileSync(new URL('../assets/portfolio/projects.js', import.meta.url), 'utf8');
 
-test('projects page carries the editorial layout and sticky index', () => {
-  for (const selector of ['.p-contact', '.p-index', '.p-feature', '.p-app', '.p-drill']) {
+test('homepage work index keeps the editorial layout and sticky index', () => {
+  for (const selector of ['.p-index', '.p-feature', '.p-app', '.p-drill', '.p-body--home']) {
     assert.ok(css.includes(selector), selector);
   }
   assert.match(css, /@media \(prefers-reduced-motion: reduce\)/);
@@ -60,4 +66,12 @@ test('projects page carries the editorial layout and sticky index', () => {
 test('projects index returns to the first chapter above the first band', () => {
   assert.match(js, /scrollY < start/);
   assert.match(js, /activate\(sections\[0\]\.id\)/);
+});
+
+test('old projects index redirects to the homepage work section', () => {
+  assert.match(redirect, /http-equiv="refresh" content="0; url=\.\.\/#du-an"/);
+  assert.match(redirect, /location\.replace\('\.\.\/#du-an'\)/);
+  assert.match(redirect, /name="robots" content="noindex/);
+  assert.doesNotMatch(redirect, /id="p-01"/);
+  assert.match(detail, /href="\.\.\/\.\.\/index\.html#du-an"/);
 });

@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nguyễn Trường Sơn — Backend Developer, .NET & Web</title>
-<meta name="description" content="Sinh viên Công nghệ phần mềm Đại học Nha Trang. Backend PHP/JavaScript, đang thực tập .NET tại Sweetsoft. Case study module tìm kiếm 805 assertion; hai app Android 117 và 57 test, 2 APK đã ký.">
+<meta name="description" content="Sinh viên Công nghệ phần mềm Đại học Nha Trang. Backend PHP/JavaScript, đang thực tập .NET tại Sweetsoft. Năm dự án: module tìm kiếm 805 assertion, hai app Android 117 và 57 test, 2 APK đã ký.">
 <link rel="canonical" href="https://son0778713447-beep.github.io/cv/">
 <meta name="theme-color" content="#F5F0E6">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Nguyễn Trường Sơn — Backend Developer, .NET & Web">
-<meta property="og:description" content="Sinh viên Công nghệ phần mềm Đại học Nha Trang. Backend PHP/JavaScript, đang thực tập .NET tại Sweetsoft. Case study module tìm kiếm 805 assertion; hai app Android 117 và 57 test, 2 APK đã ký.">
+<meta property="og:description" content="Sinh viên Công nghệ phần mềm Đại học Nha Trang. Backend PHP/JavaScript, đang thực tập .NET tại Sweetsoft. Năm dự án: module tìm kiếm 805 assertion, hai app Android 117 và 57 test, 2 APK đã ký.">
 <meta property="og:url" content="https://son0778713447-beep.github.io/cv/">
 <meta property="og:image" content="https://son0778713447-beep.github.io/cv/share.png">
 <meta property="og:image:width" content="1200">
@@ -18,9 +18,9 @@
 <meta property="og:locale" content="vi_VN">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Nguyễn Trường Sơn — Backend Developer, .NET & Web">
-<meta name="twitter:description" content="Sinh viên Công nghệ phần mềm Đại học Nha Trang. Backend PHP/JavaScript, đang thực tập .NET tại Sweetsoft. Case study module tìm kiếm 805 assertion; hai app Android 117 và 57 test, 2 APK đã ký.">
+<meta name="twitter:description" content="Sinh viên Công nghệ phần mềm Đại học Nha Trang. Backend PHP/JavaScript, đang thực tập .NET tại Sweetsoft. Năm dự án: module tìm kiếm 805 assertion, hai app Android 117 và 57 test, 2 APK đã ký.">
 <meta name="twitter:image" content="https://son0778713447-beep.github.io/cv/share.png">
-<link rel="preload" as="image" href="project/hero-search.png" imagesrcset="project/hero-search-800.png 800w, project/hero-search.png 1440w" imagesizes="(max-width: 1023px) 92vw, 45vw">
+<link rel="preload" as="image" href="project/hero-search.webp" imagesrcset="project/hero-search-800.webp 800w, project/hero-search.webp 1440w" imagesizes="(max-width: 1023px) 92vw, 45vw" type="image/webp" fetchpriority="high">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -32,6 +32,21 @@
   "email": "mailto:son.nt.65cntt@ntu.edu.vn",
   "url": "https://son0778713447-beep.github.io/cv/",
   "sameAs": ["https://github.com/son0778713447-beep"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Dự án của Nguyễn Trường Sơn",
+  "numberOfItems": 5,
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "SystemRoomBookingManagement", "url": "https://son0778713447-beep.github.io/cv/du-an/system-room-booking/" },
+    { "@type": "ListItem", "position": 2, "name": "SmartAlarmReminder", "url": "https://github.com/son0778713447-beep/SmartAlarmReminder" },
+    { "@type": "ListItem", "position": 3, "name": "AppQuanLyChiTieu", "url": "https://github.com/son0778713447-beep/65133051-AppQuanLyChiTieu" },
+    { "@type": "ListItem", "position": 4, "name": "AndroidProgramming", "url": "https://github.com/son0778713447-beep/65133051-AndroidProgramming" },
+    { "@type": "ListItem", "position": 5, "name": "MaNguonMo_CNTT2", "url": "https://github.com/son0778713447-beep/MaNguonMo_CNTT2" }
+  ]
 }
 </script>
 <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__revealReady)document.documentElement.classList.add('rv-safe')},2500)</script>
@@ -46,10 +61,12 @@
 <link rel="stylesheet" href="assets/portfolio/tokens.css">
 <link rel="stylesheet" href="assets/portfolio/base.css">
 <link rel="stylesheet" href="assets/portfolio/home.css">
+<link rel="stylesheet" href="assets/portfolio/projects.css">
 <link rel="modulepreload" href="assets/moments/moments.js">
 <link rel="modulepreload" href="assets/moments/lib.js">
 <link rel="modulepreload" href="assets/moments/cursor-spotlight/moment.js">
 <link rel="modulepreload" href="assets/moments/counter-rolls/moment.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
 </head>
 <body>
 <a class="skip" href="#main">Bỏ qua điều hướng</a>
@@ -57,15 +74,21 @@
   <div class="wrap nav__inner">
     <a class="brand" href="index.html" aria-current="page"><span class="brand__mark">S.</span><span>Trường Sơn</span></a>
     <nav class="nav__links" id="nav-menu" aria-label="Chính">
-      <a href="du-an/">Dự án</a>
-      <a href="#kinh-nghiem">Kinh nghiệm</a>
-      <a href="#ky-nang">Kỹ năng</a>
-      <a href="#lien-he">Liên hệ</a>
-      <a class="nav__cv" href="cv.pdf">Tải CV</a>
+      <p class="nav__panel-label mono" aria-hidden="true">Điều hướng</p>
+      <a href="#du-an"><span class="nav__num" aria-hidden="true">01</span><span class="nav__label">Dự án</span></a>
+      <a href="#kinh-nghiem"><span class="nav__num" aria-hidden="true">02</span><span class="nav__label">Kinh nghiệm</span></a>
+      <a href="#ky-nang"><span class="nav__num" aria-hidden="true">03</span><span class="nav__label">Kỹ năng</span></a>
+      <a href="#lien-he"><span class="nav__num" aria-hidden="true">04</span><span class="nav__label">Liên hệ</span></a>
+      <a class="nav__cv" href="cv.pdf">Tải CV <span aria-hidden="true">↓</span></a>
+      <div class="nav__meta">
+        <a href="mailto:son.nt.65cntt@ntu.edu.vn">son.nt.65cntt@ntu.edu.vn</a>
+        <a href="https://github.com/son0778713447-beep" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
     </nav>
     <a class="btn btn--small" href="cv.pdf">Tải CV <span class="arrow">↓</span></a>
     <button class="nav__toggle" type="button" aria-label="Mở menu" aria-controls="nav-menu" aria-expanded="false">Menu</button>
   </div>
+  <div class="nav__scrim" aria-hidden="true"></div>
 </header>
 
 <main id="main" tabindex="-1">
@@ -99,7 +122,10 @@
             <span class="browser__tag">LIVE DEMO</span>
           </div>
           <div class="browser__body">
-            <img src="project/hero-search.png" srcset="project/hero-search-800.png 800w, project/hero-search.png 1440w" sizes="(max-width: 1023px) 92vw, 45vw" width="1440" height="1080" fetchpriority="high" decoding="async" alt="Trang kết quả tìm kiếm của đồ án với bộ lọc thành phố, ngày và danh sách cơ sở lưu trú.">
+            <picture>
+              <source type="image/webp" srcset="project/hero-search-800.webp 800w, project/hero-search.webp 1440w" sizes="(max-width: 1023px) 92vw, 45vw">
+              <img src="project/hero-search.png" srcset="project/hero-search-800.png 800w, project/hero-search.png 1440w" sizes="(max-width: 1023px) 92vw, 45vw" width="1440" height="1080" fetchpriority="high" decoding="async" alt="Trang kết quả tìm kiếm của đồ án với bộ lọc thành phố, ngày và danh sách cơ sở lưu trú.">
+            </picture>
           </div>
         </figure>
         <div class="float float--bottom">
@@ -126,79 +152,182 @@
     </div>
   </section>
 
-  <section class="section" id="du-an" aria-labelledby="du-an-h">
+  <section class="section section--work" id="du-an" aria-labelledby="du-an-h">
     <div class="wrap">
       <div class="section__head">
         <div>
           <span class="mono section__num rv-rise">02 / Dự án</span>
-          <h2 id="du-an-h" data-rv="heading">Một đồ án sâu.<br>Vài app<br><em>đã kiểm thử.</em></h2>
+          <h2 id="du-an-h" data-rv="heading">Năm dự án.<br>Ba nền tảng.<br><em>Một cách làm.</em></h2>
         </div>
-        <p class="section__lead rv-rise" style="--rv-delay:220ms">Đồ án nhóm ba người: tôi viết trọn module tìm kiếm. Bên cạnh đó là hai app Android đã build lại, có test và APK, cùng vài bài tập còn giữ trong repo.</p>
+        <div class="section__aside">
+          <p class="section__lead rv-rise" style="--rv-delay:220ms">Từ module tìm kiếm PHP tới hai app Android đã ký APK. Mỗi dự án đều có phần tôi tự viết, số liệu kiểm thử và một thứ tôi học được.</p>
+          <div class="work-stats rv-rise" style="--rv-delay:300ms" aria-label="Tóm tắt dự án">
+            <div><strong>5</strong><span>dự án</span></div>
+            <div><strong>201</strong><span>bài test</span></div>
+            <div><strong>2</strong><span>APK đã ký</span></div>
+          </div>
+        </div>
       </div>
+    </div>
 
-      <a class="feature" href="du-an/system-room-booking/" aria-label="Xem case study SystemRoomBookingManagement">
-        <div class="feature__copy rv-rise" style="--rv-delay:120ms">
-          <span class="mono">Đồ án nhóm · 2026</span>
-          <h3>SystemRoomBooking<wbr>Management</h3>
-          <p>Mini OTA cho TP.HCM. Khách tìm chỗ theo ngày và số khách; đối tác đăng cơ sở và giá; quản trị duyệt trước khi lên sàn.</p>
-          <ul class="tags">
-            <li>PHP 8.2</li>
-            <li>MySQL</li>
-            <li>PHPUnit 11</li>
-            <li>JavaScript</li>
-          </ul>
-          <div class="feature__links">
-            <span class="link-arrow">Xem case study <span>→</span></span>
-            <span class="link-arrow link-arrow--muted">Chạy demo <span>↗</span></span>
-          </div>
-        </div>
-        <div class="feature__visual rv-rise" style="--rv-delay:180ms">
-          <figure class="browser browser--feature">
-            <div class="browser__bar">
-              <span class="browser__dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="browser__url">systemroombooking.local/search</span>
-            </div>
-            <div class="browser__body">
-              <img src="project/search.png" srcset="project/search-800.png 800w, project/search.png 1440w" sizes="(max-width: 1023px) 92vw, 55vw" width="1440" height="800" loading="lazy" decoding="async" alt="Trang kết quả tìm kiếm với bộ lọc giá, cách thanh toán và các thẻ cơ sở lưu trú.">
-            </div>
-          </figure>
-          <div class="float float--feature">
-            <span class="mono">8 module</span>
-            <strong>22 bảng</strong>
-          </div>
-        </div>
-      </a>
+    <div class="wrap p-body p-body--home">
+      <aside class="p-index" aria-label="Mục lục dự án">
+        <p class="mono p-index__label">Mục lục</p>
+        <ol>
+          <li><a href="#p-01" aria-current="true"><span>01</span>SystemRoom</a></li>
+          <li><a href="#p-02"><span>02</span>SmartAlarmReminder</a></li>
+          <li><a href="#p-03"><span>03</span>AppQuanLyChiTieu</a></li>
+          <li><a href="#p-04"><span>04—05</span>Bài tập</a></li>
+        </ol>
+      </aside>
 
-      <div class="repo-grid rv-rise" style="--rv-delay:240ms">
-        <a class="repo" href="https://github.com/son0778713447-beep/SmartAlarmReminder">
-          <span class="repo__num">01</span>
-          <div>
-            <h4>SmartAlarmReminder</h4>
-            <p>Nhắc lịch và báo thức exact alarm trên Android: Room, Hilt, hoãn và khôi phục sau reboot.</p>
-            <span class="repo__meta">Kotlin · Compose · Room · 117 test</span>
-            <span class="repo__link">Mở kho ↗</span>
+      <div class="p-chapters">
+
+        <section class="p-chapter" id="p-01" aria-labelledby="p-01-h">
+          <div class="p-chapter__head">
+            <span class="p-chapter__num">01</span>
+            <div>
+              <p class="mono">Đồ án nhóm · 2026</p>
+              <h2 id="p-01-h" data-rv="heading">SystemRoom<br>BookingManagement</h2>
+            </div>
           </div>
-        </a>
-        <a class="repo" href="https://github.com/son0778713447-beep/65133051-AppQuanLyChiTieu">
-          <span class="repo__num">02</span>
-          <div>
-            <h4>AppQuanLyChiTieu</h4>
-            <p>Quản lý chi tiêu Android: Firestore transaction, tìm kiếm không dấu, xuất CSV, giao diện sáng/tối.</p>
-            <span class="repo__meta">Java · Firebase · 57 test · APK v1.0.0</span>
-            <span class="repo__link">Mở kho ↗</span>
+          <div class="p-feature rv-rise" style="--rv-delay:60ms">
+            <div class="p-chapter__copy">
+              <p>Mini OTA cho TP.HCM. Tôi viết trọn module tìm kiếm: từ chuẩn hoá query tới phân bổ phòng, giao diện kết quả và bảy tệp kiểm thử.</p>
+              <ul class="tags">
+                <li>PHP 8.2</li>
+                <li>MySQL</li>
+                <li>PHPUnit 11</li>
+                <li>JavaScript</li>
+              </ul>
+              <dl class="p-chapter__facts">
+                <div><dt>Phần tôi viết</dt><dd>11 tệp · 1.856 dòng</dd></div>
+                <div><dt>Kiểm thử</dt><dd>27 test · 805 assertion</dd></div>
+                <div><dt>Cơ sở dữ liệu</dt><dd>22 bảng</dd></div>
+              </dl>
+              <div class="p-chapter__links">
+                <a class="p-link" href="du-an/system-room-booking/">Đọc case study <span aria-hidden="true">→</span></a>
+                <a class="p-link" href="https://github.com/son0778713447-beep/SystemRoomBookingManagement" target="_blank" rel="noopener">Mã nguồn <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="p-feature__visual">
+              <figure class="browser">
+                <div class="browser__bar">
+                  <span class="browser__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                  <span class="browser__url">systemroombooking.local/search</span>
+                </div>
+                <div class="browser__body" data-moment="picture-develops" data-moment-opts='{"look":"film"}'>
+                  <img src="project/search-800.webp" width="800" height="500" loading="lazy" decoding="async" alt="Trang kết quả tìm kiếm với bộ lọc giá, cách thanh toán và các thẻ cơ sở lưu trú.">
+                </div>
+              </figure>
+              <div class="p-feature__float"><span class="mono">8 module</span><strong>22 bảng</strong></div>
+            </div>
           </div>
-        </a>
-        <a class="repo" href="https://github.com/son0778713447-beep/MaNguonMo_CNTT2">
-          <span class="repo__num">03</span>
-          <div>
-            <h4>MaNguonMo_CNTT2</h4>
-            <p>34 tệp bài tập PHP: form, mảng, đọc ghi tệp, không framework.</p>
-            <span class="repo__meta">PHP · HTML</span>
-            <span class="repo__link">Mở kho ↗</span>
+        </section>
+
+        <section class="p-chapter" id="p-02" aria-labelledby="p-02-h">
+          <div class="p-chapter__head">
+            <span class="p-chapter__num">02</span>
+            <div>
+              <p class="mono">Android · Kotlin · 2026</p>
+              <h2 id="p-02-h" data-rv="heading">SmartAlarm<br>Reminder</h2>
+            </div>
           </div>
-        </a>
+          <div class="p-app">
+            <div class="p-chapter__copy rv-rise" style="--rv-delay:60ms">
+              <p>Nhắc lịch và báo thức exact alarm. Hoãn, tắt, khôi phục sau reboot; dữ liệu chỉ nằm trên máy, không tài khoản, không backend.</p>
+              <ul class="tags">
+                <li>Kotlin</li>
+                <li>Jetpack Compose</li>
+                <li>Room</li>
+                <li>Hilt</li>
+              </ul>
+              <dl class="p-chapter__facts">
+                <div><dt>Kiểm thử</dt><dd>117 · 97 unit + 20 Room</dd></div>
+                <div><dt>Phát hành</dt><dd>APK 12,9 MB · đã ký</dd></div>
+                <div><dt>Bug đã sửa</dt><dd>Snooze sau reboot</dd></div>
+              </dl>
+              <div class="p-chapter__links">
+                <a class="p-link" href="https://github.com/son0778713447-beep/SmartAlarmReminder" target="_blank" rel="noopener">Mở kho <span aria-hidden="true">↗</span></a>
+                <a class="p-link" href="https://github.com/son0778713447-beep/SmartAlarmReminder/releases/download/v1.0.0/SmartAlarmReminder-1.0.0.apk">Tải APK <span aria-hidden="true">↓</span></a>
+              </div>
+            </div>
+            <div class="p-app__visual rv-rise" style="--rv-delay:140ms">
+              <span class="p-app__ghost" aria-hidden="true">02</span>
+              <div class="p-app__phones">
+                <figure class="p-phone p-phone--back"><img src="project/apps/smartalarm-dashboard.webp" width="540" height="960" loading="lazy" decoding="async" alt="Dashboard SmartAlarmReminder với lịch hẹn hôm nay."></figure>
+                <figure class="p-phone p-phone--mid"><img src="project/apps/smartalarm-detail.webp" width="540" height="960" loading="lazy" decoding="async" alt="Chi tiết lịch hẹn: giờ, chế độ báo thức, hoãn 10 phút."></figure>
+                <figure class="p-phone p-phone--front"><img src="project/apps/smartalarm-alarm.webp" width="540" height="960" loading="lazy" decoding="async" alt="Màn hình báo thức toàn màn hình với nút tắt và hoãn."></figure>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="p-chapter" id="p-03" aria-labelledby="p-03-h">
+          <div class="p-chapter__head">
+            <span class="p-chapter__num">03</span>
+            <div>
+              <p class="mono">Android · Java · 2026</p>
+              <h2 id="p-03-h" data-rv="heading">AppQuanLy<br>ChiTieu</h2>
+            </div>
+          </div>
+          <div class="p-app p-app--reverse">
+            <div class="p-chapter__copy rv-rise" style="--rv-delay:60ms">
+              <p>Quản lý chi tiêu: Firestore transaction, tìm kiếm không dấu, xuất CSV. Giao diện sáng/tối, số dư và hạn mức cập nhật nguyên tử.</p>
+              <ul class="tags">
+                <li>Java</li>
+                <li>Firebase</li>
+                <li>Material 3</li>
+                <li>GitHub Actions</li>
+              </ul>
+              <dl class="p-chapter__facts">
+                <div><dt>Kiểm thử</dt><dd>57 unit test</dd></div>
+                <div><dt>Tích hợp</dt><dd>CI GitHub Actions</dd></div>
+                <div><dt>Phát hành</dt><dd>APK v1.0.0 · đã ký</dd></div>
+              </dl>
+              <div class="p-chapter__links">
+                <a class="p-link" href="https://github.com/son0778713447-beep/65133051-AppQuanLyChiTieu" target="_blank" rel="noopener">Mở kho <span aria-hidden="true">↗</span></a>
+                <a class="p-link" href="https://github.com/son0778713447-beep/65133051-AppQuanLyChiTieu/releases/download/v1.0.0/QuanLyChiTieu-v1.0.0.apk">Tải APK <span aria-hidden="true">↓</span></a>
+                <a class="p-link" href="https://youtu.be/ED8yjYk9qbw" target="_blank" rel="noopener">Video demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="p-app__visual rv-rise" style="--rv-delay:140ms">
+              <span class="p-app__ghost" aria-hidden="true">03</span>
+              <div class="p-app__phones">
+                <figure class="p-phone p-phone--back"><img src="project/apps/quanlychitieu-light.webp" width="540" height="960" loading="lazy" decoding="async" alt="Màn hình ví quản lý chi tiêu, giao diện sáng."></figure>
+                <figure class="p-phone p-phone--front"><img src="project/apps/quanlychitieu-dark.webp" width="540" height="960" loading="lazy" decoding="async" alt="Màn hình ví quản lý chi tiêu, giao diện tối."></figure>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="p-chapter p-drills" id="p-04" aria-labelledby="p-04-h">
+          <div class="p-drills__head">
+            <div>
+              <p class="mono">04—05 / Bài tập &amp; thực hành</p>
+              <h2 id="p-04-h" data-rv="heading">Học bằng cách <em>làm lại.</em></h2>
+            </div>
+          </div>
+          <a class="p-drill rv-rise" href="https://github.com/son0778713447-beep/65133051-AndroidProgramming" target="_blank" rel="noopener">
+            <span class="p-drill__num">04</span>
+            <div>
+              <h3>AndroidProgramming</h3>
+              <p>18 ứng dụng nhỏ trong học phần Android: intent, fragment, RecyclerView, một bản demo Firebase.</p>
+            </div>
+            <span class="p-drill__meta">Java · Android <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="p-drill rv-rise" style="--rv-delay:80ms" href="https://github.com/son0778713447-beep/MaNguonMo_CNTT2" target="_blank" rel="noopener">
+            <span class="p-drill__num">05</span>
+            <div>
+              <h3>MaNguonMo_CNTT2</h3>
+              <p>34 tệp bài tập PHP: form, mảng, đọc ghi tệp, không framework.</p>
+            </div>
+            <span class="p-drill__meta">PHP · HTML <span aria-hidden="true">↗</span></span>
+          </a>
+          <p class="p-drills__note rv-rise" style="--rv-delay:160ms">Còn vài repo bài tập khác trên <a href="https://github.com/son0778713447-beep" target="_blank" rel="noopener">GitHub</a>.</p>
+        </section>
+
       </div>
-      <p class="section__more rv-rise"><a href="du-an/">Xem tất cả dự án <span aria-hidden="true">→</span></a></p>
     </div>
   </section>
 
@@ -318,5 +447,6 @@
 </main>
 
 <script type="module" src="assets/portfolio/home.js"></script>
+<script type="module" src="assets/portfolio/projects.js"></script>
 </body>
 </html>
