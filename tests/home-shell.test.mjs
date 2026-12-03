@@ -21,3 +21,17 @@ test('homepage shell uses the new design system', () => {
   assert.match(html, /data-moment="cursor-spotlight"/);
   assert.match(html, /data-rv="heading"/);
 });
+
+const js = readFileSync(new URL('../assets/portfolio/home.js', import.meta.url), 'utf8');
+const css = readFileSync(new URL('../assets/portfolio/home.css', import.meta.url), 'utf8');
+
+test('home nav focuses the chosen section and tracks the page boundaries', () => {
+  for (const id of ['du-an', 'kinh-nghiem', 'ky-nang', 'lien-he']) {
+    assert.match(html, new RegExp(`id="${id}"[^>]*tabindex="-1"`));
+  }
+  assert.match(js, /const activate = \(id\)/);
+  assert.match(js, /activate\(sections\[sections\.length - 1\]\.id\)/);
+  assert.match(js, /target\.focus\(\{ preventScroll: true \}\)/);
+  assert.match(js, /scrollY \+ innerHeight >= document\.documentElement\.scrollHeight - 4/);
+  assert.match(css, /main > section\[tabindex="-1"\]:focus\s*\{[^}]*outline:\s*none/);
+});

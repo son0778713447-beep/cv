@@ -29,7 +29,18 @@ function initNav() {
   // keyboard users land on the first link and get the visible focus state.
   toggle.addEventListener('click', (event) => setOpen(!isOpen(), event.detail === 0));
   menu.addEventListener('click', (event) => {
-    if (event.target.closest('a')) close();
+    const link = event.target.closest('a');
+    if (!link) return;
+    const hash = link.getAttribute('href');
+    const target = hash && hash.startsWith('#') && hash.length > 1 ? document.querySelector(hash) : null;
+    close(false);
+    if (target) {
+      // Keep focus with the section the visitor chose, not back at the toggle.
+      // The timeout lets the browser apply the fragment and smooth scroll first.
+      setTimeout(() => target.focus({ preventScroll: true }), 0);
+    } else {
+      toggle.focus({ preventScroll: true });
+    }
   });
   if (scrim) scrim.addEventListener('click', () => close());
 
@@ -70,14 +81,16 @@ function initActive() {
     .filter(Boolean);
   if (!links.length || !sections.length) return;
 
+  const activate = (id) => {
+    for (const link of links) {
+      if (link.getAttribute('href') === `#${id}`) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+  };
+
   const io = new IntersectionObserver((entries) => {
     for (const entry of entries) {
-      if (!entry.isIntersecting) continue;
-      for (const link of links) {
-        const on = link.getAttribute('href') === `#${entry.target.id}`;
-        if (on) link.setAttribute('aria-current', 'true');
-        else link.removeAttribute('aria-current');
-      }
+      if (entry.isIntersecting) activate(entry.target.id);
     }
   }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
   sections.forEach((section) => io.observe(section));
@@ -88,7 +101,9 @@ function initActive() {
   const onScroll = () => {
     const first = sections[0].getBoundingClientRect();
     const start = first.top + scrollY - innerHeight * 0.4;
-    if (scrollY < start) clear();
+    const atBottom = scrollY + innerHeight >= document.documentElement.scrollHeight - 4;
+    if (atBottom) activate(sections[sections.length - 1].id);
+    else if (scrollY < start) clear();
   };
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();

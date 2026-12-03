@@ -58,6 +58,9 @@ test('homepage work index keeps the editorial layout and sticky index', () => {
     assert.ok(css.includes(selector), selector);
   }
   assert.match(css, /@media \(prefers-reduced-motion: reduce\)/);
+  assert.match(css, /\.p-feature:hover \.browser \{ transform: rotate\(1deg\)/);
+  assert.match(css, /\.p-app__visual:hover \.p-phone--back \{ transform: rotate\(-7deg\)/);
+  assert.match(css, /\.p-drill:hover \{ padding-left: 0/);
   assert.match(js, /IntersectionObserver/);
   assert.match(js, /aria-current/);
   assert.match(js, /--p-progress/);

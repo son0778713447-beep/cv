@@ -624,5 +624,15 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .p-now__dot { animation: none; }
-  .p-print, .p-phone { transition: none; }
+  .p-print, .p-phone, .p-feature .browser { transition: none; }
+  .p-contact__inner:hover .p-print { transform: none; }
+  .p-contact__inner:hover .p-print--phone-a { transform: rotate(-3deg) translateY(-10px); }
+  .p-contact__inner:hover .p-print--phone-b { transform: rotate(2.5deg) translateY(14px); }
+  .p-contact__inner:hover .p-print--phone-c { transform: rotate(-1.5deg) translateY(-2px); }
+  .p-feature:hover .browser { transform: rotate(1deg); }
+  .p-app__visual:hover .p-phone--back { transform: rotate(-7deg) translateY(10px); }
+  .p-app__visual:hover .p-phone--mid { transform: rotate(2deg) translateY(-8px); }
+  .p-app__visual:hover .p-phone--front { transform: rotate(7deg) translateY(14px); }
+  .p-drill:hover { padding-left: 0; padding-right: 0; }
+  .p-drill:hover .p-drill__meta span { transform: none; }
 }
